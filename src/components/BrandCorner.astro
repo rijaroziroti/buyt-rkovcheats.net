@@ -1,0 +1,27 @@
+---
+import { SITE_NAV_MARK } from '../config/site';
+import { t } from '../i18n';
+---
+
+<a href="/" class="brand-corner" data-brand-corner aria-label={t.ui.homeAria}>
+  <span class="brand-corner__shell">
+    <img
+      src={SITE_NAV_MARK}
+      alt=""
+      aria-hidden="true"
+      width={40}
+      height={40}
+      class="brand-corner__mark"
+      draggable="false"
+      loading="eager"
+      decoding="async"
+      fetchpriority="high"
+    />
+    <span
+      class="brand-corner__title font-[family-name:var(--font-heading)] text-xs font-bold uppercase tracking-wider sm:text-sm"
+      aria-hidden="true"
+    >
+      Valorant <span class="text-primary">Hacks</span>
+    </span>
+  </span>
+</a>

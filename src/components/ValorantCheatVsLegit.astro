@@ -1,0 +1,82 @@
+---
+import { valorantCheatVsLegit } from '../data/valorantCheatVsLegit';
+import { productPath } from '../utils/path';
+
+interface Props {
+  class?: string;
+}
+
+const { class: className } = Astro.props;
+const d = valorantCheatVsLegit;
+---
+
+<section
+  class:list={['valorant-vs-legit', className]}
+  aria-labelledby="valorant-vs-legit-title"
+  data-valorant-vs-legit
+>
+  <header class="valorant-vs-legit__header">
+    <p class="valorant-vs-legit__eyebrow">
+      <span class="valorant-vs-legit__eyebrow-dot" aria-hidden="true" />
+      {d.eyebrow}
+    </p>
+    <h2 id="valorant-vs-legit-title" class="valorant-vs-legit__title">
+      <span class="valorant-vs-legit__title-primary">{d.titlePrimary}</span>
+      <span class="valorant-vs-legit__title-accent">
+        {d.titleAccentLines.map((line) => (
+          <span class="valorant-vs-legit__title-line">{line}</span>
+        ))}
+      </span>
+    </h2>
+  </header>
+
+  <div class="valorant-vs-legit__table-wrap" tabindex="0" aria-label="Valorant hacks compared to vanilla play">
+    <table class="valorant-vs-legit__table">
+      <thead>
+        <tr>
+          <th scope="col" class="valorant-vs-legit__th valorant-vs-legit__th--feature">
+            <span class="sr-only">Feature</span>
+          </th>
+          <th scope="col" class="valorant-vs-legit__th valorant-vs-legit__th--cheat valorant-vs-legit__th--pick">
+            <button type="button" class="valorant-vs-legit__box-btn" data-valorant-vs-legit-cell aria-pressed="false">
+              {d.colCheat}
+            </button>
+          </th>
+          <th scope="col" class="valorant-vs-legit__th valorant-vs-legit__th--vanilla valorant-vs-legit__th--pick">
+            <button type="button" class="valorant-vs-legit__box-btn" data-valorant-vs-legit-cell aria-pressed="false">
+              {d.colVanilla}
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          d.rows.map((row) => (
+            <tr>
+              <th scope="row" class="valorant-vs-legit__feature">
+                {row.feature}
+              </th>
+              <td class="valorant-vs-legit__cell valorant-vs-legit__cell--pick">
+                <button type="button" class="valorant-vs-legit__box-btn" data-valorant-vs-legit-cell aria-pressed="false">
+                  {row.withCheat}
+                </button>
+              </td>
+              <td class="valorant-vs-legit__cell valorant-vs-legit__cell--pick">
+                <button type="button" class="valorant-vs-legit__box-btn" data-valorant-vs-legit-cell aria-pressed="false">
+                  {row.vanilla}
+                </button>
+              </td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <p class="valorant-vs-legit__footnote">
+    {d.footnote}{' '}
+    <a href={productPath('lite')}>Valorant Lite</a>
+    {' · '}
+    <a href={productPath('pro')}>Valorant Pro</a>
+  </p>
+</section>

@@ -1,0 +1,275 @@
+﻿node.exe : npm warn Unknown env config "devdir". This will stop working in the next major version of npm. See `npm 
+help npmrc` for supported config options.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm warn Unknow...config options.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+> hacksvalorant@0.0.1 seo:audit
+> node scripts/seo-audit.mjs && node scripts/seo-schema-prices.mjs
+
+{
+  "pageCount": 110,
+  "canonical": {
+    "ok": 110,
+    "http": [],
+    "wrongHost": [],
+    "missing": []
+  },
+  "robots": {
+    "indexable": 104,
+    "noindex": [
+      "/404.html",
+      "/go/cloud-dma/",
+      "/go/hwid-spoofer/",
+      "/go/skin-changer/",
+      "/go/ugc/",
+      "/go/valorant/"
+    ]
+  },
+  "https": {
+    "mixedContentLinks": []
+  },
+  "schema": {
+    "withJsonLd": 109,
+    "without": [
+      "/404.html"
+    ]
+  },
+  "links": {
+    "brokenInternal": []
+  },
+  "sitemap": {
+    "urlCount": 104,
+    "httpUrls": [],
+    "redirectStubPaths": [],
+    "inSitemapNotBuilt": [],
+    "builtNotInSitemap": [],
+    "sitemapNotBuilt": []
+  },
+  "edge": {
+    "httpToHttps301": true,
+    "wwwToValorant301": true,
+    "hstsHeadersFile": true,
+    "hstsWorker": true,
+    "workerRunFirst": true,
+    "detail": "Edge: Worker intercepts requests before static assets (run_worker_first)."
+  },
+  "integrations": {
+    "googleSiteVerification": false,
+    "bingSiteVerification": false,
+    "ga4": false,
+    "seoLocalEnvFile": false,
+    "sitemapSubmitUrl": "https://hacksvalorant.net/sitemap-index.xml",
+    "indexNowKeyPublic": true,
+    "note": "GSC/Bing sitemap submit and IndexNow HTTP 200 require verification tokens in config/seo.local.env (or CF Build vars) plus a live deploy."
+  }
+}
+Product schema prices OK for 6 slugs
+AUDIT_SUMMARY {"broken":15,"brokenList":["/site.webmanifest","/favicon.ico","/favicon-32.png","/favicon-16.png","/favicon.svg","/apple-touch-icon.png","/_astro/PageHeading.DlQVMXr0.css","/sitemap-index.xml","/_astro/prose.BX0KYJbC.css","/_astro/ResponsiveImage.DuYIBdp3.css","/_astro/forum.CTeDylWL.css","/_astro/products.CtaDWNdr.css","/setup/","/_astro/reviews.Dtc5zdk8.css","/_astro/support.B9VA7ymG.css"],"noSchema":["404.html"],"indexableCount":104,"noindexCount":6}
+{
+  "htmlPages": 110,
+  "noCanonical": [],
+  "httpCanonical": [],
+  "externalCanonical": [],
+  "noindex": [
+    "404.html",
+    "go/cloud-dma/index.html",
+    "go/hwid-spoofer/index.html",
+    "go/skin-changer/index.html",
+    "go/ugc/index.html",
+    "go/valorant/index.html"
+  ],
+  "indexable": [
+    "about/index.html",
+    "blog/ban-risk-official/index.html",
+    "blog/bones/index.html",
+    "blog/buy-guide/index.html",
+    "blog/cheat-codes/index.html",
+    "blog/client-tips/index.html",
+    "blog/compare-valorant-hacks/index.html",
+    "blog/console-cmds/index.html",
+    "blog/esp/index.html",
+    "blog/external/index.html",
+    "blog/features/index.html",
+    "blog/fov/index.html",
+    "blog/hwid/index.html",
+    "blog/index.html",
+    "blog/lite-vs-pro/index.html",
+    "blog/script/index.html",
+    "blog/script-limits/index.html",
+    "blog/security-error/index.html",
+    "blog/security-patch/index.html",
+    "blog/skins/index.html",
+    "blog/stream-proof/index.html",
+    "blog/use-codes/index.html",
+    "blog/valorant-ability-esp/index.html",
+    "blog/valorant-esp-explained/index.html",
+    "blog/valorant-hacks-features/index.html",
+    "blog/valorant-modes-guide/index.html",
+    "brand/index.html",
+    "faq/index.html",
+    "forum/admin-official/index.html",
+    "forum/after-patch/index.html",
+    "forum/aim-smooth/index.html",
+    "forum/aim-smoothing-start/index.html",
+    "forum/audio-vs-esp/index.html",
+    "forum/backup-before-update/index.html",
+    "forum/beginner-mistakes/index.html",
+    "forum/best-valorant-maps-for-beginners/index.html",
+    "forum/budget-weapons/index.html",
+    "forum/camo-local-only/index.html",
+    "forum/cave-night-colors/index.html",
+    "forum/cave-preset/index.html",
+    "forum/chargeback-warning/index.html",
+    "forum/choose-tier/index.html",
+    "forum/cloud-dma-question/index.html",
+    "forum/discord-ticket-speed/index.html",
+    "forum/dual-monitor-overlay/index.html",
+    "forum/duo-comms-overlay/index.html",
+    "forum/esp-include/index.html",
+    "forum/esp-radar-basics/index.html",
+    "forum/esp-setup/index.html",
+    "forum/esp-vs-radar/index.html",
+    "forum/ext-loader/index.html",
+    "forum/f1-console/index.html",
+    "forum/favorite-map/index.html",
+    "forum/fov-settings/index.html",
+    "forum/fps-drop-long-session/index.html",
+    "forum/fps-drops-patch/index.html",
+    "forum/hwid-check/index.html",
+    "forum/index.html",
+    "forum/keybind-clash/index.html",
+    "forum/lite-or-pro/index.html",
+    "forum/lite-pro/index.html",
+    "forum/lite-upgrade-path/index.html",
+    "forum/mac-parallels-no/index.html",
+    "forum/mission-loot-filters/index.html",
+    "forum/objective-radar-timing/index.html",
+    "forum/overlay-too-busy/index.html",
+    "forum/patch-day-status/index.html",
+    "forum/patch-wait-time/index.html",
+    "forum/pre-install/index.html",
+    "forum/recoil-drill/index.html",
+    "forum/second-monitor-map/index.html",
+    "forum/security-init/index.html",
+    "forum/share-presets/index.html",
+    "forum/shared-family-pc/index.html",
+    "forum/skin-info/index.html",
+    "forum/smartscreen-loader/index.html",
+    "forum/spawn-overlay-timing/index.html",
+    "forum/strafe-safe/index.html",
+    "forum/strafe-server/index.html",
+    "forum/stream-check/index.html",
+    "forum/thermal-map-colors/index.html",
+    "forum/ugc-timeline/index.html",
+    "forum/valorant-account-security/index.html",
+    "forum/valorant-minimal-overlay/index.html",
+    "forum/valorant-patch-tool-compatibility/index.html",
+    "forum/valorant-radar-tip/index.html",
+    "forum/valorant-tool-features-discussion/index.html",
+    "forum/vpn-portal-login/index.html",
+    "forum/wifi-vs-ethernet/index.html",
+    "forum/wrong-tier-refund/index.html",
+    "index.html",
+    "privacy/index.html",
+    "products/valorant-hacks/cloud-dma/index.html",
+    "products/valorant-hacks/hwid-spoofer/index.html",
+    "products/valorant-hacks/index.html",
+    "products/valorant-hacks/lite/index.html",
+    "products/valorant-hacks/pro/index.html",
+    "products/valorant-hacks/ugc/index.html",
+    "products/valorant-hacks/unlock-all/index.html",
+    "products/valorant-hacks/utilities/index.html",
+    "reviews/index.html",
+    "status/index.html",
+    "support/index.html",
+    "terms/index.html"
+  ],
+  "noSchema": [
+    "404.html"
+  ],
+  "noDescription": [],
+  "noTitle": [],
+  "canonicalNotHttps": [],
+  "brokenInternalHrefs": [
+    "/site.webmanifest",
+    "/favicon.ico",
+    "/favicon-32.png",
+    "/favicon-16.png",
+    "/favicon.svg",
+    "/apple-touch-icon.png",
+    "/_astro/PageHeading.DlQVMXr0.css",
+    "/sitemap-index.xml",
+    "/_astro/prose.BX0KYJbC.css",
+    "/_astro/ResponsiveImage.DuYIBdp3.css",
+    "/_astro/forum.CTeDylWL.css",
+    "/_astro/products.CtaDWNdr.css",
+    "/setup/",
+    "/_astro/reviews.Dtc5zdk8.css",
+    "/_astro/support.B9VA7ymG.css"
+  ]
+}
+node.exe : npm warn Unknown env config "devdir". This will stop working in the next major version of npm. See `npm 
+help npmrc` for supported config options.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm warn Unknow...config options.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+> hacksvalorant@0.0.1 seo:edge
+> node scripts/verify-edge-seo.mjs
+
+{
+  "httpToHttps301": true,
+  "wwwToValorant301": true,
+  "hstsHeadersFile": true,
+  "hstsWorker": true,
+  "workerRunFirst": true,
+  "detail": "Edge: Worker intercepts requests before static assets (run_worker_first)."
+}
+node.exe : npm warn Unknown env config "devdir". This will stop working in the next major version of npm. See `npm 
+help npmrc` for supported config options.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm warn Unknow...config options.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+> hacksvalorant@0.0.1 seo:links
+> node scripts/check-external-links.mjs
+
+OK  https://zadeyo.com/products/valorant-cheats?aff=RIJA  HTTP 200
+OK  https://zadeyo.com/products/skin-changer-cheats?aff=RIJA  HTTP 200
+OK  https://zadeyo.com/products/hwid-spoofer?aff=RIJA  HTTP 200
+OK  https://zadeyo.com/products/ugc?aff=RIJA  HTTP 200
+OK  https://zadeyo.com/products/cloud-dma?aff=RIJA  HTTP 200
+OK  https://discord.com/invite/Vu85F8auQS  HTTP 200
+
+All 6 external URL(s) OK.
+node.exe : npm warn Unknown env config "devdir". This will stop working in the next major version of npm. See `npm 
+help npmrc` for supported config options.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm warn Unknow...config options.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+> hacksvalorant@0.0.1 seo:cannibalization
+> node scripts/seo-cannibalization-report.mjs
+
+Forum/blog title overlap pairs (≥2 shared tokens): 8
+  /forum/security-init/ ↔ /blog/security-error/ [vanguard, failed, initialize]
+  /forum/aim-smooth/ ↔ /blog/script-limits/ [aimbot, smoothing]
+  /forum/camo-local-only/ ↔ /blog/skins/ [skin, preview]
+  /forum/f1-console/ ↔ /blog/use-codes/ [loader, after]
+  /forum/patch-day-status/ ↔ /blog/security-patch/ [patch, status]
+  /forum/skin-info/ ↔ /blog/skins/ [skin, changer]
+  /forum/stream-check/ ↔ /blog/stream-proof/ [stream, proof]
+  /forum/valorant-radar-tip/ ↔ /blog/esp/ [radar, hack]

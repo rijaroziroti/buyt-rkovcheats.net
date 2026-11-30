@@ -1,0 +1,57 @@
+{
+  "market": "global_english",
+  "updated": "2026-11-27",
+  "p1": [
+  {
+    "keyword": "valorant radar hack",
+    "url": "/products/valorant-hacks/lite/",
+    "intent": "commercial"
+  },
+  {
+    "keyword": "minimap esp valorant",
+    "url": "/blog/esp/",
+    "intent": "informational"
+  },
+  {
+    "keyword": "valorant triggerbot settings",
+    "url": "/blog/script/",
+    "intent": "informational"
+  },
+  {
+    "keyword": "valorant dma cheats",
+    "url": "/products/valorant-hacks/cloud-dma/",
+    "intent": "commercial"
+  },
+  {
+    "keyword": "cloud dma valorant",
+    "url": "/products/valorant-hacks/cloud-dma/",
+    "intent": "commercial"
+  }
+],
+  "p2": [
+  "aimbot vs esp vs wallhack"
+],
+  "added_on_site_2026_11_27": [
+  "valorant weapon esp",
+  "valorant deathbox esp",
+  "valorant map hack",
+  "valorant no recoil",
+  "best valorant cheats 2026",
+  "valorant skeleton esp",
+  "valorant box esp",
+  "valorant soft aim settings",
+  "javelin valorant cheats",
+  "valorant hack price",
+  "shield esp valorant",
+  "health bar esp valorant",
+  "undetected valorant cheats",
+  "undetected valorant hacks"
+],
+  "gsc_checklist": [
+    "Add property https://hacksvalorant.net",
+    "Submit sitemap-index.xml",
+    "After 14 days, export top 50 queries",
+    "Compare queries to docs/seo-inventory.csv h1 column",
+    "Log mismatches in this file or a sheet"
+  ]
+}
