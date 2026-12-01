@@ -21,6 +21,7 @@
     "seo:edge": "node scripts/verify-edge-seo.mjs",
     "seo:production": "node scripts/verify-edge-seo.mjs && node scripts/seo-env-report.mjs",
     "seo:smoke": "node scripts/smoke-production.mjs",
+    "seo:smoke:apex": "node scripts/smoke-production.mjs --apex",
     "seo:smoke:local": "node scripts/smoke-dist.mjs",
     "seo:postdeploy": "node scripts/seo-postdeploy.mjs",
     "seo:ping-sitemap": "node scripts/ping-sitemaps.mjs",
