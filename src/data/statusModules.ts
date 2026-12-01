@@ -21,7 +21,7 @@ export const STATUS_MODULES: StatusModule[] = [
   },
   {
     id: 'pro-script',
-    name: 'Script & movement macro',
+    name: 'Aimbot & soft aim',
     tiers: 'Pro',
     status: 'online',
     note: 'Skillshot aim, target priority, recoil profiles',
@@ -31,7 +31,7 @@ export const STATUS_MODULES: StatusModule[] = [
     name: 'HWID Spoofer utility',
     tiers: 'Standalone',
     status: 'online',
-    note: 'Hardware ID reset workflow after Vanguard flags',
+    note: 'Hardware ID reset workflow after BattlEye flags',
   },
   {
     id: 'loader',

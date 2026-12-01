@@ -1,10 +1,10 @@
-# h-cksvalorant.net (Valorant Hacks)
+# buytarkovcheats.net (Escape from Tarkov Hacks)
 
-Static marketing site for **Valorant** PC hacks — built with [Astro](https://astro.build).
+Static marketing site for **Escape from Tarkov** PC hacks — built with [Astro](https://astro.build).
 
-**Canonical domain:** `https://hacksvalorant.net`
+**Canonical domain:** `https://buytarkovcheats.net`
 
-Valorant-focused site only — no other game titles in product copy.
+Escape from Tarkov-focused site only — no other game titles in product copy.
 
 ## Develop
 
@@ -22,7 +22,7 @@ npm run build
 
 ## Course submission (≤100 MB per file)
 
-Zip **this folder** (`hacksvalorant.net-main`). Exclude `node_modules/`, `dist/`, and `.git/` (recipients run `npm install` then `npm run build:lean`).
+Zip **this folder** (`buyt-rkovcheats.net-main`). Exclude `node_modules/`, `dist/`, and `.git/` (recipients run `npm install` then `npm run build:lean`). Do not merge other game site clones from `Downloads/` into this project.
 
 ```bash
 npm run submission:size

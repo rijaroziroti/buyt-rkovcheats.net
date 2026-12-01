@@ -1,8 +1,8 @@
 # Duplicate content report (body similarity)
 
-Generated: 2026-11-30
+Generated: 2026-12-01
 
-Scanned **85** blog/forum URLs in `dist/`.
+Scanned **84** blog/forum URLs in `dist/`.
 
 ## Thresholds
 

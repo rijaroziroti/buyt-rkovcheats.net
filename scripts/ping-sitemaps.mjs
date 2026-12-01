@@ -6,7 +6,7 @@ import { loadDotEnv } from './load-dotenv.mjs';
 
 loadDotEnv();
 
-const origin = (process.env.SITE_ORIGIN || 'https://hacksvalorant.net').replace(/\/$/, '');
+const origin = (process.env.SITE_ORIGIN || 'https://buytarkovcheats.net').replace(/\/$/, '');
 const sitemap = `${origin}/sitemap-index.xml`;
 const encoded = encodeURIComponent(sitemap);
 

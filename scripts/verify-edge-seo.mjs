@@ -19,8 +19,8 @@ const wrangler = read('wrangler.toml');
 
 const workerHttpToHttps =
   /url\.protocol === 'http:'/.test(worker) && /target\.protocol = 'https:'/.test(worker);
-const workerWwwToValorant =
-  /www\.hacksvalorant\.net/.test(worker) && /hacksvalorant\.net/.test(worker) && /301/.test(worker);
+const workerWwwToApex =
+  /www\.buytarkovcheats\.net/.test(worker) && /buytarkovcheats\.net/.test(worker) && /301/.test(worker);
 const workerRunFirst = /run_worker_first\s*=\s*true/.test(wrangler);
 const hstsInHeaders = /Strict-Transport-Security:\s*max-age=31536000/i.test(headers);
 const hstsInWorker = /max-age=31536000/.test(worker);
@@ -28,7 +28,7 @@ const hstsInWorker = /max-age=31536000/.test(worker);
 export function edgeSeoChecks() {
   return {
     httpToHttps301: workerHttpToHttps && workerRunFirst,
-    wwwToValorant301: workerWwwToValorant && workerRunFirst,
+    wwwToApex301: workerWwwToApex && workerRunFirst,
     hstsHeadersFile: hstsInHeaders,
     hstsWorker: hstsInWorker,
     workerRunFirst,

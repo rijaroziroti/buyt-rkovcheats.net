@@ -12,12 +12,24 @@ const sitemapIndex = path.join(dist, 'sitemap-index.xml');
 
 const NOINDEX_OK = new Set([
   '404.html',
-  'go/valorant/index.html',
+  'go/tarkov/index.html',
   'go/skin-changer/index.html',
   'go/hwid-spoofer/index.html',
   'go/ugc/index.html',
   'go/cloud-dma/index.html',
 ]);
+
+/** Forum threads that mirror a blog pillar (noindex + canonical to blog). */
+const forumMirrorCanonical = new Map();
+const forumSrc = fs.readFileSync(path.join(root, 'src', 'data', 'forum.ts'), 'utf8');
+for (const block of forumSrc.split(/slug:\s*['"]/g).slice(1)) {
+  const slug = block.match(/^([\w-]+)['"]/)?.[1];
+  const sourcePath = block.match(/sourcePath:\s*['"](\/blog\/[^'"]+)['"]/)?.[1];
+  if (slug && sourcePath) {
+    NOINDEX_OK.add(`forum/${slug}/index.html`);
+    forumMirrorCanonical.set(`forum/${slug}/index.html`, sourcePath);
+  }
+}
 
 function walkHtml(dir, acc = []) {
   for (const name of fs.readdirSync(dir)) {
@@ -35,8 +47,9 @@ if (!fs.existsSync(robotsPath)) {
 } else {
   const robots = fs.readFileSync(robotsPath, 'utf8');
   if (!/^\s*Allow:\s*\//m.test(robots)) failures.push('robots.txt missing Allow: /');
-  if (/Disallow:\s*\/\s*$/m.test(robots) || /Disallow:\s*\/\s*\n/.test(robots)) {
-    failures.push('robots.txt disallows entire site (Disallow: /)');
+  const defaultAgent = robots.match(/User-agent:\s*\*[\s\S]*?(?=User-agent:|$)/i)?.[0] ?? '';
+  if (/Disallow:\s*\/\s*$/m.test(defaultAgent) || /Disallow:\s*\/\s*\n/m.test(defaultAgent)) {
+    failures.push('robots.txt disallows entire site for User-agent: * (Disallow: /)');
   }
   if (!robots.includes('sitemap-index.xml')) failures.push('robots.txt missing sitemap-index.xml');
 }
@@ -45,6 +58,18 @@ const htmlFiles = walkHtml(dist);
 let indexable = 0;
 for (const file of htmlFiles) {
   const rel = path.relative(dist, file).replace(/\\/g, '/');
+  if (forumMirrorCanonical.has(rel)) {
+    const html = fs.readFileSync(file, 'utf8');
+    const want = forumMirrorCanonical.get(rel).replace(/\/$/, '');
+    const canon = html.match(/<link rel="canonical" href="([^"]+)"/i)?.[1];
+    if (!canon || !canon.replace(/\/$/, '').endsWith(want)) {
+      failures.push(`forum mirror canonical expected blog ${want}: ${rel}`);
+    }
+    if (!/name="robots" content="noindex/i.test(html)) {
+      failures.push(`forum mirror missing noindex: ${rel}`);
+    }
+    continue;
+  }
   if (NOINDEX_OK.has(rel)) continue;
   const html = fs.readFileSync(file, 'utf8');
   if (/name="robots" content="noindex/i.test(html)) {
@@ -55,7 +80,7 @@ for (const file of htmlFiles) {
     failures.push(`missing index,follow robots meta: ${rel}`);
     continue;
   }
-  if (!/<link rel="canonical" href="https:\/\/hacksvalorant\.net\//i.test(html)) {
+  if (!/<link rel="canonical" href="https:\/\/buytarkovcheats\.net\//i.test(html)) {
     failures.push(`canonical not https apex: ${rel}`);
   }
   indexable += 1;

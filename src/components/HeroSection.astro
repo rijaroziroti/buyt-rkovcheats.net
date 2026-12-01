@@ -37,13 +37,13 @@ const heroMarqueePills = [
   <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,var(--primary)_0%,transparent_55%)] opacity-20" aria-hidden="true" />
 
   <div class="relative mx-auto flex max-w-6xl flex-col justify-center px-5">
-    <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
-      <div class="w-full max-w-xl space-y-6 text-left md:space-y-7 lg:max-w-2xl">
+    <div class="hero-layout grid min-w-0 items-center gap-10 lg:grid-cols-2 lg:gap-16 xl:gap-20">
+      <div class="hero-layout__copy w-full min-w-0 max-w-full space-y-6 text-left sm:max-w-xl md:space-y-7 lg:max-w-none lg:pr-4 xl:pr-8">
         {h.eyebrow ? (
           <Badge variant="secondary" class="uppercase tracking-wider">{h.eyebrow}</Badge>
         ) : null}
 
-        <PageHeading title={heroHeading} id="hero-title" variant="hero" />
+        <PageHeading title={heroHeading} id="hero-title" variant="hero" class="page-heading--hero-home" />
 
         <p class="max-w-xl text-sm leading-relaxed text-neutral-900 dark:text-neutral-300 md:text-base">
           {h.subtitle}
@@ -61,7 +61,7 @@ const heroMarqueePills = [
         </div>
       </div>
 
-      <div class="mx-auto flex w-full max-w-xl flex-col items-center gap-5 lg:mx-0 lg:max-w-none lg:items-end">
+      <div class="hero-layout__media mx-auto flex w-full min-w-0 max-w-xl flex-col items-center gap-5 pl-0 lg:mx-0 lg:max-w-none lg:items-end lg:pl-2 xl:pl-4">
         <ImageSlider id="home-hero" variant="hero" images={HERO_CAROUSEL_SLIDES} />
         <div class="grid w-full grid-cols-2 gap-2.5 sm:gap-3">
           {heroMetrics.map(({ metric: m, icon }) => (

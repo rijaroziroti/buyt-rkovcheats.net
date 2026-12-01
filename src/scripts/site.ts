@@ -131,12 +131,12 @@ function initThemeMetaColor() {
   observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
 }
 
-function initValorantVsLegit() {
-  document.querySelectorAll('[data-valorant-vs-legit]').forEach((root) => {
-    if (root.getAttribute('data-valorant-vs-legit-bound') === 'true') return;
-    root.setAttribute('data-valorant-vs-legit-bound', 'true');
+function initTarkovVsLegit() {
+  document.querySelectorAll('[data-tarkov-vs-legit]').forEach((root) => {
+    if (root.getAttribute('data-tarkov-vs-legit-bound') === 'true') return;
+    root.setAttribute('data-tarkov-vs-legit-bound', 'true');
 
-    const cells = root.querySelectorAll<HTMLButtonElement>('[data-valorant-vs-legit-cell]');
+    const cells = root.querySelectorAll<HTMLButtonElement>('[data-tarkov-vs-legit-cell]');
     if (!cells.length) return;
 
     const select = (target: HTMLButtonElement) => {
@@ -206,7 +206,7 @@ function bootSite() {
   initFonts();
   initFaqFilters();
   initSupportPlaybook();
-  initValorantVsLegit();
+  initTarkovVsLegit();
   initNavHighlight();
   initInPageScroll();
   initProductDescToggle();

@@ -1,27 +1,28 @@
-/** Canonical Valorant hero & blog imagery (Supabase seo-media-library / valorant). */
-export const VALORANT_SUPABASE_IMAGES = [
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/valorant/225f6a30-6122-4c29-9cf0-e9e2b7459c9b/1796040047362-quneyx-img2.webp',
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/valorant/225f6a30-6122-4c29-9cf0-e9e2b7459c9b/1796040003213-af0f58-img1.webp',
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/valorant/db96dd6b-75a5-461a-9e6c-183555fd166c/1795711564160-vxhmfg-hwid-spoofer-banner.webp',
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/valorant/0e8cac87-34a2-43c4-86a8-b81d9b69148b/1794253542440-vy6srs-neon-valorant-aimbot-interface.webp',
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/valorant/02ab714e-de37-423b-81f2-afd7f7fd8d28/1793455063253-xwjslf-1-2-webp-309350f53434ceeb48bfb1837f8647ba.webp',
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/valorant/02ab714e-de37-423b-81f2-afd7f7fd8d28/1793455014013-in14n8-2-webp-7f1f09ea0214f5ec9ccb296f8cf86329.webp',
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/valorant/02ab714e-de37-423b-81f2-afd7f7fd8d28/1793449666887-9n7cly-valorant-esp-archway-showdown.webp',
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/valorant/02ab714e-de37-423b-81f2-afd7f7fd8d28/1793449284668-okxp6u-futuristic-valorant-corridor-battle-hud.webp',
+/** Canonical Escape from Tarkov hero & blog imagery (Supabase seo-media-library / tarkov). */
+export const TARKOV_SUPABASE_IMAGES = [
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/cca2201a-cc10-4e8d-8111-5846274d9396/1795973876924-bcf76p-i-tried-the-best-tarkov-cheat-2-6-screenshot.webp',
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/cca2201a-cc10-4e8d-8111-5846274d9396/1795973851358-lh7px1-i-tried-the-best-tarkov-cheat-3-12-screenshot.webp',
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/cca2201a-cc10-4e8d-8111-5846274d9396/1795973827871-60cbqf-i-tried-the-best-tarkov-cheat-3-20-screenshot.webp',
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/a9f4c0ff-33ca-4a16-975b-30648c04cb8c/1794650282570-d0xc5g-first-person-warehouse-esp-encounter.webp',
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/17b9a1bf-b085-4c30-aa99-c77f87181cc5/1794424763252-8qceyr-tactical-warehouse-sightline.webp',
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/a0f5bd09-1a27-4419-abd8-b568665f8a40/1794263462907-9g6dw1-voltkeys-eft-cheating-with-best-firmware-and-cheat-jhvvsutx23e-873x491-2m34s.webp',
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/c7f7b806-cb3e-4eea-8fa1-eca85c479073/1793620107713-f70bow-levo-escapefromtarkov-2-aimbot.webp',
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/c7f7b806-cb3e-4eea-8fa1-eca85c479073/1793620106865-4q7gvn-zadeyo-escapefromtarkov-4-misc.webp',
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/tarkov/c7f7b806-cb3e-4eea-8fa1-eca85c479073/1793620104474-r45hnh-zadeyo-escapefromtarkov-1-visuals.webp',
 ] as const;
 
 /** Local hero asset (optional blog/OG pool). */
-export const VALORANT_HERO_LOCAL_GAMEPLAY = '/images/hero/valorant-gameplay-shot.png';
+export const TARKOV_HERO_LOCAL_GAMEPLAY = '/images/hero/tarkov-gameplay-shot.png';
 
-/** @deprecated Use VALORANT_SUPABASE_IMAGES — kept for productGallery import name. */
-export const VALORANT_HERO_IMAGES = VALORANT_SUPABASE_IMAGES;
+/** @deprecated Use TARKOV_SUPABASE_IMAGES — kept for productGallery import name. */
+export const TARKOV_HERO_IMAGES = TARKOV_SUPABASE_IMAGES;
 
 /** Pool for blog fallbacks — Supabase only (local paths need prebuilt -{width}.webp). */
-export const VALORANT_MEDIA_URLS: readonly string[] = [...VALORANT_SUPABASE_IMAGES];
+export const TARKOV_MEDIA_URLS: readonly string[] = [...TARKOV_SUPABASE_IMAGES];
 
-/** Blog cards & article heroes — stable Valorant screenshot per slug from your Supabase library. */
+/** Blog cards & article heroes — stable Escape from Tarkov screenshot per slug from your Supabase library. */
 export function resolveBlogPostImage(slug: string): string {
-  return valorantBlogImageForSlug(slug);
+  return tarkovBlogImageForSlug(slug);
 }
 
 export interface HeroCarouselSlide {
@@ -31,75 +32,81 @@ export interface HeroCarouselSlide {
   captionDesc: string;
 }
 
-/** Homepage hero carousel — Valorant gameplay & cheat overlay screenshots. */
+/** Homepage hero carousel — all nine Supabase Escape from Tarkov screenshots. */
 export const HERO_CAROUSEL_SLIDES: HeroCarouselSlide[] = [
   {
-    src: VALORANT_SUPABASE_IMAGES[0]!,
-    alt: 'Valorant 5v5 gameplay on PC with tactical overlay',
-    caption: 'Live server combat',
-    captionDesc: 'Valorant duels with ESP and radar tuned for Unrated and Competitive.',
+    src: TARKOV_SUPABASE_IMAGES[3]!,
+    alt: 'First-person warehouse firefight with Escape from Tarkov ESP markers',
+    caption: 'Warehouse ESP',
+    captionDesc: 'See contacts before you swing on Factory and reserve loot runs.',
   },
   {
-    src: VALORANT_SUPABASE_IMAGES[1]!,
-    alt: 'Valorant map fight with agent abilities and HUD callouts',
-    caption: 'Round control',
-    captionDesc: 'Read site pushes and utility before you commit to a fight.',
+    src: TARKOV_SUPABASE_IMAGES[4]!,
+    alt: 'Tactical warehouse sightlines in Escape from Tarkov with overlay callouts',
+    caption: 'Sightline reads',
+    captionDesc: 'Hold angles knowing who is pushing the far aisle.',
   },
   {
-    src: VALORANT_SUPABASE_IMAGES[6]!,
-    alt: 'Valorant ESP archway showdown with player boxes',
-    caption: 'Player ESP',
-    captionDesc: 'Boxes and distance on archway fights—Lite awareness in action.',
+    src: TARKOV_SUPABASE_IMAGES[1]!,
+    alt: 'Escape from Tarkov Lite ESP boxes on an outdoor raid screenshot',
+    caption: 'Outdoor awareness',
+    captionDesc: 'Distance caps and team colors for mixed PMC and Scav raids.',
   },
   {
-    src: VALORANT_SUPABASE_IMAGES[7]!,
-    alt: 'Valorant corridor battle with futuristic ESP HUD',
-    caption: 'Corridor trades',
-    captionDesc: 'Low-clutter overlay for tight map angles and retakes.',
+    src: TARKOV_SUPABASE_IMAGES[0]!,
+    alt: 'Escape from Tarkov cheat overlay during a mid-raid firefight on PC',
+    caption: 'Live raid overlay',
+    captionDesc: 'ESP and radar stack for matchmaking queues on Windows.',
   },
   {
-    src: VALORANT_SUPABASE_IMAGES[4]!,
-    alt: 'Valorant cheat overlay on live match screenshot',
-    caption: 'Readable overlay',
-    captionDesc: 'Team colors and distance filters for long sessions.',
+    src: TARKOV_SUPABASE_IMAGES[2]!,
+    alt: 'Escape from Tarkov overlay during a close-range engagement',
+    caption: 'Close fights',
+    captionDesc: 'Pair Lite reads with Pro aim help when trades get messy.',
   },
   {
-    src: VALORANT_SUPABASE_IMAGES[5]!,
-    alt: 'Valorant ESP and radar during mid-round rotation',
-    caption: 'Radar & rotations',
-    captionDesc: '2D radar plus on-screen tags for split-map reads.',
+    src: TARKOV_SUPABASE_IMAGES[8]!,
+    alt: 'Escape from Tarkov player ESP and visuals overlay on a live raid screenshot',
+    caption: 'Lite visuals',
+    captionDesc: 'Player boxes, distance, and HUD tags tuned for long PMC sessions.',
   },
   {
-    src: VALORANT_SUPABASE_IMAGES[3]!,
-    alt: 'Valorant Pro aimbot interface with neon HUD',
-    caption: 'Pro aim stack',
-    captionDesc: 'Soft aim and smoothing presets from the portal loader.',
+    src: TARKOV_SUPABASE_IMAGES[6]!,
+    alt: 'Escape from Tarkov aimbot menu with FOV and smoothing on PC',
+    caption: 'Pro aimbot',
+    captionDesc: 'Soft aim, bone priority, and recoil profiles from the portal loader.',
   },
   {
-    src: VALORANT_SUPABASE_IMAGES[2]!,
-    alt: 'Valorant HWID spoofer utility banner',
-    caption: 'HWID utility',
-    captionDesc: 'Hardware recovery path when Vanguard flags your PC—separate from combat tiers.',
+    src: TARKOV_SUPABASE_IMAGES[7]!,
+    alt: 'Escape from Tarkov misc cheat modules on the desktop loader',
+    caption: 'Portal modules',
+    captionDesc: 'Toggle ESP, radar, and assist tools from one loader UI.',
+  },
+  {
+    src: TARKOV_SUPABASE_IMAGES[5]!,
+    alt: 'Escape from Tarkov external loader running on PC with gameplay preview',
+    caption: 'Loader in action',
+    captionDesc: 'External overlay on top of live Tarkov—status-checked after every patch.',
   },
 ];
 
 /** LCP preload + default OG/social preview (first hero slide). */
-export const PRIMARY_HERO_IMAGE = VALORANT_SUPABASE_IMAGES[0]!;
+export const PRIMARY_HERO_IMAGE = HERO_CAROUSEL_SLIDES[0]!.src;
 
 /** ESP-heavy shot for pages that want cheat-overlay art in OG cards. */
-export const OG_ESP_HERO_IMAGE = VALORANT_SUPABASE_IMAGES[6]!;
+export const OG_ESP_HERO_IMAGE = TARKOV_SUPABASE_IMAGES[3]!;
 
 /** Stable cover per blog slug (cycles Supabase library). */
-export function valorantBlogImageForSlug(slug: string): string {
+export function tarkovBlogImageForSlug(slug: string): string {
   let hash = 0;
   for (let i = 0; i < slug.length; i++) {
     hash = (hash * 31 + slug.charCodeAt(i)) >>> 0;
   }
-  const index = hash % VALORANT_MEDIA_URLS.length;
-  return VALORANT_MEDIA_URLS[index]!;
+  const index = hash % TARKOV_MEDIA_URLS.length;
+  return TARKOV_MEDIA_URLS[index]!;
 }
 
-/** @deprecated Use valorantBlogImageForSlug */
-export function valorantCoverForSlug(slug: string): string {
-  return valorantBlogImageForSlug(slug);
+/** @deprecated Use tarkovBlogImageForSlug */
+export function tarkovCoverForSlug(slug: string): string {
+  return tarkovBlogImageForSlug(slug);
 }

@@ -7,12 +7,12 @@ npm run submission:size
 ```
 
 - **Source tree** (excludes `node_modules/`, `dist/`, `.git/`): ~16 MB  
-- **Largest tracked file**: `public/brand/valorant-favicon-source.png` (~2 MB) — under 100 MB  
-- **Do not zip `node_modules`** — includes `workerd.exe` (~106 MB) and blows the limit  
+- **Largest tracked source file**: under **1 MB** — all files under 100 MB  
+- **Do not zip `node_modules/`** — includes `@cloudflare/workerd-windows-64` (~106 MB single binary)  
 
 ## What to upload
 
-Zip the project root **`h-cksvalorant.net-main`** with:
+Zip the project root **`buyt-rkovcheats.net-main`** with:
 
 | Include | Exclude |
 |---------|---------|
@@ -20,6 +20,10 @@ Zip the project root **`h-cksvalorant.net-main`** with:
 
 Recipient runs: `npm install` → `npm run build:lean` → `npm run check`
 
-## Valorant-only scope
+## Escape from Tarkov-only scope
 
-All routes under `/products/valorant-hacks/`. No Apex / other-game product paths in this repo. Forum slugs like `cave-*` are Valorant preset nicknames (URLs unchanged for SEO).
+This repo is **only** buytarkovcheats.net (Escape from Tarkov). Do not merge clones of other games from `Downloads/` into this folder.
+
+- Product routes: `/products/tarkov-hacks/` only  
+- No Valorant, Apex, CS2, or other-game product paths  
+- Forum slugs like `cave-*` are Tarkov preset nicknames (URLs kept for SEO)

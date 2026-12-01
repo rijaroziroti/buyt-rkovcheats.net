@@ -1,6 +1,6 @@
-# Valorant hacks / cheats — keyword inventory vs competitor research
+# Escape from Tarkov hacks / cheats — keyword inventory vs competitor research
 
-Generated: 2026-11-30. Updated again same day: `USER_COMPETITOR_BATCH_KEYWORDS` (legit ESP, internal/external, lifetime/monthly, ranked, updates log, footstep/money ESP, HVCI, bhop/OBS, hypervisor, cheapest, trigger bot, etc.) — all prior terms kept.
+Generated: 2026-11-30. Updated: 2026-12-01 — removed Valorant terms (agent/spike/shield ESP), added quest/container/exfil ESP, canonical ESP pillar `/blog/tarkov-esp-explained/` only (`/blog/esp/` 301).
 
 ## 1. Your site inventory (grouped)
 
@@ -8,97 +8,97 @@ Source: deduped phrases in [`src/config/seoKeywords.ts`](../src/config/seoKeywor
 
 ### Head / buy intent
 
-- valorant hacks, valorant cheats
-- buy valorant hacks, buy valorant cheats
-- best valorant hacks 2026, best valorant cheats 2026
-- private valorant cheat
-- undetected valorant hacks, undetected valorant cheats, valorant cheats undetected
-- compare valorant hacks, valorant hacks lite vs pro, lite vs pro valorant hacks
-- valorant hacks price, valorant hack price, valorant cheats price, cheap valorant hacks
-- how to get valorant hacks, how to get valorant scripts
-- instant delivery valorant cheat
-- hacksvalorant.net
+- tarkov hacks, tarkov cheats
+- buy tarkov hacks, buy tarkov cheats
+- best tarkov hacks 2026, best tarkov cheats 2026
+- private tarkov cheat
+- undetected tarkov hacks, undetected tarkov cheats, tarkov cheats undetected
+- compare tarkov hacks, tarkov hacks lite vs pro, lite vs pro tarkov hacks
+- tarkov hacks price, tarkov hack price, tarkov cheats price, cheap tarkov hacks
+- how to get tarkov hacks, how to get tarkov scripts
+- instant delivery tarkov cheat
+- buytarkovcheats.net
 
 ### ESP / awareness (Lite)
 
-- valorant esp, valorant wallhack, valorant map hack
-- player esp valorant, valorant player esp, enemy player esp
-- agent esp valorant, spike esp valorant, shield esp valorant
-- skeleton esp valorant, valorant box esp, valorant health esp, health bar esp valorant
-- valorant weapon esp, valorant ability esp, ability esp valorant, utility esp valorant
-- valorant radar, 2d radar valorant, valorant radar hack, valorant radar overlay
-- valorant snaplines, valorant chams, valorant utility esp
-- fog of war wallhack valorant (blog + global list)
+- tarkov esp, tarkov wallhack, tarkov map hack
+- player esp tarkov, tarkov player esp, pmc esp tarkov
+- quest helper tarkov, quest esp tarkov, container esp tarkov, exfil esp tarkov
+- skeleton esp tarkov, tarkov box esp, tarkov health esp, health bar esp tarkov
+- tarkov weapon esp, tarkov ability esp, ability esp tarkov, utility esp tarkov
+- tarkov radar, 2d radar tarkov, tarkov radar hack, tarkov radar overlay
+- tarkov snaplines, tarkov chams, tarkov utility esp
+- fog of war wallhack tarkov (blog + global list)
 
 ### Aim / combat (Pro)
 
-- valorant script, valorant aimbot, valorant aimbot cheat
-- valorant soft aim, soft aim valorant, valorant soft aim settings
-- visibility check aimbot valorant, colorbot valorant, valorant glow esp
-- valorant silent aim, silent aim valorant, smart aim valorant, bone aim valorant
-- valorant triggerbot, aimbot smoothing valorant
-- valorant no recoil, valorant recoil control, valorant recoil control macros
-- valorant movement assist, script smoothing valorant
+- tarkov script, tarkov aimbot, tarkov aimbot cheat
+- tarkov soft aim, soft aim tarkov, tarkov soft aim settings
+- visibility check aimbot tarkov, colorbot tarkov, tarkov glow esp
+- tarkov silent aim, silent aim tarkov, smart aim tarkov, bone aim tarkov
+- tarkov triggerbot, aimbot smoothing tarkov
+- tarkov no recoil, tarkov recoil control, tarkov recoil control macros
+- tarkov movement assist, script smoothing tarkov
 
 ### Utilities / risk / status
 
-- valorant hwid spoofer, valorant hwid ban, valorant hwid ban reset, hwid ban valorant
-- VAN 152 valorant
-- valorant skin changer, valorant unlock all
-- valorant dma cheat, valorant cloud dma, valorant external cheat, external loader valorant
-- vanguard valorant, valorant anti cheat, valorant ban risk
-- valorant cheat status, valorant hack status, patch-ready valorant hacks, valorant patch day cheats
-- valorant stream proof, streamproof Valorant
-- valorant loader setup, valorant cheat troubleshooting
+- tarkov hwid spoofer, tarkov hwid ban, tarkov hwid ban reset, hwid ban tarkov
+- VAN 152 tarkov
+- tarkov skin changer, tarkov unlock all
+- tarkov dma cheat, tarkov cloud dma, tarkov external cheat, external loader tarkov
+- vanguard tarkov, tarkov anti cheat, tarkov ban risk
+- tarkov cheat status, tarkov hack status, patch-ready tarkov hacks, tarkov patch day cheats
+- tarkov stream proof, streamproof Escape from Tarkov
+- tarkov loader setup, tarkov cheat troubleshooting
 
 ### Community
 
-- valorant hacks reviews, valorant cheat forum, valorant cheat discussion
-- valorant security discussions, valorant cheat updates
+- tarkov hacks reviews, tarkov cheat forum, tarkov cheat discussion
+- tarkov security discussions, tarkov cheat updates
 
 ### Removed (off-niche / wrong game)
 
-These were pruned so meta and global lists stay Valorant-native:
+These were pruned so meta and global lists stay Escape from Tarkov-native:
 
-- valorant cash esp, supply esp valorant, valorant ammo crate ESP
-- valorant hide spot esp, valorant container esp, valorant camera esp
-- valorant hazard esp, structure esp valorant (structure)
+- tarkov cash esp, supply esp tarkov, tarkov ammo crate ESP
+- tarkov hide spot esp, tarkov camera esp (container esp **added** Dec 2026 on Lite + loot blog)
+- tarkov hazard esp, structure esp tarkov (structure)
 
 ---
 
 ## 2. Competitor research (public SERP pages — terms only)
 
-Domains reviewed for wording patterns (not copied): **procheat.pro**, **buyvalorantcheat.com**, **cheatsforvalorant.com**, **madchad.net**, **saturnspoofer.com** (Valorant ESP / ban / HWID articles).
+Domains reviewed for wording patterns (not copied): **procheat.pro**, **buytarkovcheat.com**, **cheatsfortarkov.com**, **madchad.net**, **saturnspoofer.com** (Escape from Tarkov ESP / ban / HWID articles).
 
 | Cluster | Terms competitors emphasize |
 |--------|-----------------------------|
-| Buy / trust | private valorant cheat, undetected, instant delivery, best valorant cheats 2026, compare tiers |
+| Buy / trust | private tarkov cheat, undetected, instant delivery, best tarkov cheats 2026, compare tiers |
 | ESP | player esp, agent esp, skeleton esp, spike esp, weapon esp, ability esp, shield esp, snaplines, glow |
 | Aim | aimbot, soft aim, silent aim, triggerbot, **colorbot**, visibility check, recoil control |
 | Wallhack education | fog of war limits, wallhack through walls (informational) |
 | HWID | hwid spoofer, hwid ban reset, **VAN 152**, hardware ban |
-| Patch / status | cheat status, patch day, loader setup, Vanguard updates |
+| Patch / status | cheat status, patch day, loader setup, BattlEye updates |
 
 ---
 
 ## 3. Gap matrix (after this pass)
 
-| Keyword | On hacksvalorant.net | Competitor strength | Primary route / action |
+| Keyword | On buytarkovcheats.net | Competitor strength | Primary route / action |
 |--------|----------------------|---------------------|-------------------------|
-| private valorant cheat | Y — meta `/`, hub, FAQ | High | `/`, `/products/valorant-hacks/` |
-| undetected valorant cheats | Y — meta home, hub, ban-risk blog | High | `/`, `/blog/ban-risk-official/` |
-| spike esp valorant | Y — meta Lite, blog | Medium–High | `/products/valorant-hacks/lite/`, features copy |
-| agent esp valorant | Y — meta Lite, home features | Medium–High | Lite + i18n feature grid |
-| shield esp valorant | Y — meta Lite | Medium | Lite product meta |
-| colorbot valorant | Y — meta Pro | Medium (ProCheat) | `/products/valorant-hacks/pro/` |
+| private tarkov cheat | Y — meta `/`, hub, FAQ | High | `/`, `/products/tarkov-hacks/` |
+| undetected tarkov cheats | Y — meta home, hub, ban-risk blog | High | `/`, `/blog/ban-risk-official/` |
+| quest helper tarkov | Y — meta Lite, product bullets | Medium | `/products/tarkov-hacks/lite/` |
+| container esp tarkov | Y — meta + loot blog | Medium | `/blog/tarkov-loot-esp/` |
+| exfil esp tarkov | Y — meta Lite + ESP guide | Medium | `/blog/tarkov-esp-explained/` |
+| colorbot tarkov | Y — meta Pro | Medium (ProCheat) | `/products/tarkov-hacks/pro/` |
 | visibility check aimbot | Y — meta Pro, feature bullets | Medium | Pro + home combat card |
-| valorant glow esp | Y — meta Pro, global list | Low–Medium | Pro meta |
-| fog of war wallhack | Y — blog esp routes + new H2 | Medium (Saturn) | `/blog/valorant-esp-explained/` |
-| VAN 152 valorant | Y — support, FAQ meta | Medium (Saturn) | `/support/`, `/faq/` |
-| valorant patch day cheats | Y — status, support | Medium | `/status/`, `/support/` |
-| best valorant cheats 2026 | Y — home, hub (prioritized in meta order) | High | `/`, hub |
-| instant delivery valorant cheat | Y — hub meta | Medium | `/products/valorant-hacks/` |
-| valorant cash / supply / ammo crate esp | **Removed** | N/A (wrong niche) | — |
+| tarkov glow esp | Y — meta Pro, global list | Low–Medium | Pro meta |
+| fog of war wallhack | Y — blog esp routes + new H2 | Medium (Saturn) | `/blog/tarkov-esp-explained/` |
+| VAN 152 tarkov | Y — support, FAQ meta | Medium (Saturn) | `/support/`, `/faq/` |
+| tarkov patch day cheats | Y — status, support | Medium | `/status/`, `/support/` |
+| best tarkov cheats 2026 | Y — home, hub (prioritized in meta order) | High | `/`, hub |
+| instant delivery tarkov cheat | Y — hub meta | Medium | `/products/tarkov-hacks/` |
+| tarkov cash / supply / ammo crate esp | **Removed** | N/A (wrong niche) | — |
 
 ---
 
@@ -109,11 +109,11 @@ After `META_TAIL` merge and slice, priority routes target:
 | Route | Focus terms (first in list) |
 |-------|----------------------------|
 | `/` | hacks, cheats, buy, best 2026, private cheat, undetected, patch-ready, esp, cheat status |
-| `/products/valorant-hacks/` | buy, private cheat, compare, best 2026, lite vs pro, price, undetected, instant delivery |
-| `/products/valorant-hacks/lite/` | esp, spike esp, agent esp, player esp, skeleton, wallhack, shield, weapon, ability, snaplines, radar, utility |
-| `/products/valorant-hacks/pro/` | aimbot, visibility check, soft aim, triggerbot, colorbot, silent aim, no recoil, glow esp, script |
+| `/products/tarkov-hacks/` | buy, private cheat, compare, best 2026, lite vs pro, price, undetected, instant delivery |
+| `/products/tarkov-hacks/lite/` | esp, loot, extract, exfil, container, quest, player esp, wallhack, radar, snaplines, chams |
+| `/products/tarkov-hacks/pro/` | aimbot, visibility check, soft aim, triggerbot, colorbot, silent aim, no recoil, glow esp, script |
 | `/support/` | troubleshooting, loader, VAN 152, hwid ban, patch day |
-| `/blog/valorant-esp-explained/` | fog of war + esp cluster (via `/blog/esp/` alias routes in focus map) |
+| `/blog/tarkov-esp-explained/` | canonical ESP/map hack pillar (`/blog/esp/` → 301 here) |
 
 Full export: `npm run seo:inventory` → [`docs/seo-inventory.csv`](seo-inventory.csv).
 

@@ -1,11 +1,11 @@
 /**
- * Unique titles/descriptions per route (Valorant–focused, no duplicate SERP copy).
+ * Unique titles/descriptions per route (Escape from Tarkov–focused, no duplicate SERP copy).
  * Titles ~50–60 chars; descriptions ≤150 chars.
  */
 
 import { BLOG_PAGE_SEO } from './pageSeoBlog';
 import { FORUM_PAGE_SEO } from './forumSeo';
-import { HOME_HERO_H1 } from './homeCopy';
+import { HOME_HERO_H1, PRODUCT_HUB_H1 } from './homeCopy';
 import type { PageSeoEntry } from './pageSeoTypes';
 import { sanitizePageH1 } from './pageSeoTypes';
 
@@ -13,154 +13,154 @@ export type { PageSeoEntry } from './pageSeoTypes';
 
 export const CORE_PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': {
-    title: 'Valorant Hacks 2026 | ESP, Aimbot & Radar PC',
+    title: 'Escape from Tarkov Hacks 2026 | Loot ESP, Aimbot PC',
     description:
-      'Buy Valorant hacks on PC: ESP, wallhack, 2D radar, and Pro soft aim. Compare Lite vs Pro, read live. Bookmark for the next Valorant patch day.',
+      'Buy Escape from Tarkov hacks on PC: loot ESP, wallhack, 2D radar, and Pro soft aim. Compare Lite vs Pro, BattlEye status, then loader setup.',
     h1: HOME_HERO_H1,
   },
-  '/products/valorant-hacks/': {
-    title: 'Buy Valorant Hacks | Compare Lite & Pro 2026',
+  '/products/tarkov-hacks/': {
+    title: 'Buy Escape from Tarkov Hacks | Compare Lite & Pro 2026',
     description:
-      'Shop Valorant hacks: Lite ESP, Pro aimbot, HWID spoofer, and skin utilities on one hub. See modules, live. Step-by-step help after partner checkout.',
-    h1: 'Buy Valorant Hacks — Compare Lite ESP & Pro Aimbot',
+      'Shop Tarkov hacks: Lite ESP, Pro aimbot, HWID spoofer, and skin utilities on one hub. See live status, module lists, and prices before checkout.',
+    h1: PRODUCT_HUB_H1,
   },
-  '/products/valorant-hacks/lite/': {
-    title: 'Valorant ESP & Wallhack | Lite Radar Hack',
+  '/products/tarkov-hacks/lite/': {
+    title: 'Escape from Tarkov ESP & Wallhack | Lite Radar Hack',
     description:
-      'Valorant Lite: player ESP, wallhack boxes, health bars, utility tags, and 2D radar for Unrated. Check. Local skin preview—cosmetics never sync live.',
-    h1: 'Buy Valorant ESP — Wallhack, 2D Radar & Player Boxes',
+      'Escape from Tarkov Lite: player ESP, wallhack boxes, health bars, utility tags, and 2D radar for online raid. Check live status before you buy.',
+    h1: 'Buy Escape from Tarkov ESP — Wallhack, 2D Radar & Player Boxes',
   },
-  '/products/valorant-hacks/pro/': {
-    title: 'Valorant Aimbot & ESP | Pro Soft Aim Hack',
+  '/products/tarkov-hacks/pro/': {
+    title: 'Escape from Tarkov Aimbot & ESP | Pro Soft Aim Hack',
     description:
-      'Valorant Pro adds soft aim, triggerbot, and recoil help on top of full Lite ESP. Built for Competitive. Local skin preview—cosmetics never sync live.',
-    h1: 'Buy Valorant Aimbot — Soft Aim, Triggerbot & Full ESP',
+      'Escape from Tarkov Pro adds soft aim, triggerbot, and recoil help on top of full Lite ESP. Built for PMC and Scav raids—verify status first.',
+    h1: 'Buy Escape from Tarkov Aimbot — Soft Aim, Triggerbot & Full ESP',
   },
-  '/products/valorant-hacks/hwid-spoofer/': {
-    title: 'Valorant HWID Spoofer | Fix Vanguard HWID Ban',
+  '/products/tarkov-hacks/hwid-spoofer/': {
+    title: 'Escape from Tarkov HWID Spoofer | Fix BattlEye HWID Ban',
     description:
-      'Hardware flagged after a Vanguard ban? Valorant HWID spoofer with portal steps for Windows 10/11—not for account-only. Vanguard-aware buyer notes.',
-    h1: 'Valorant HWID Spoofer — Vanguard Hardware Ban Fix',
+      'Hardware flagged after a BattlEye ban? Escape from Tarkov HWID spoofer with portal steps for Windows 10/11—not for account-only restrictions.',
+    h1: 'Escape from Tarkov HWID Spoofer — BattlEye Hardware Ban Fix',
   },
-  '/products/valorant-hacks/ugc/': {
-    title: 'Valorant Ban Appeal Tool | Case Templates',
+  '/products/tarkov-hacks/ugc/': {
+    title: 'Escape from Tarkov Ban Appeal Tool | Case Templates',
     description:
-      'Organize Valorant ban appeals with templates and case notes. Helps you file evidence; outcomes still. Ethernet beats Wi‑Fi jitter for long sessions.',
-    h1: 'Valorant Ban Appeals — Appeal Templates & Case Tracking',
+      'Organize Tarkov ban appeals with templates and case notes. File evidence faster—outcomes still depend on Battlestate and BattlEye.',
+    h1: 'Escape from Tarkov Ban Appeals — Appeal Templates & Case Tracking',
   },
-  '/products/valorant-hacks/unlock-all/': {
-    title: 'Valorant Skin Changer | Local Gun Preview',
+  '/products/tarkov-hacks/unlock-all/': {
+    title: 'Escape from Tarkov Skin Changer | Local Gun Preview',
     description:
-      'Preview Valorant skins and gun buddies on your client only. Teammates see real loadouts. Standalone. Star ratings from verified Valorant buyers.',
-    h1: 'Valorant Skin Changer — Local Loadout & Gun Buddy Preview',
+      'Preview Escape from Tarkov skins and gun buddies on your client only. Teammates see real loadouts. Standalone cosmetic checkout from the hub.',
+    h1: 'Escape from Tarkov Skin Changer — Local Loadout & Gun Buddy Preview',
   },
-  '/products/valorant-hacks/cloud-dma/': {
-    title: 'Valorant DMA Cheats | Cloud Hardware Path',
+  '/products/tarkov-hacks/cloud-dma/': {
+    title: 'Escape from Tarkov DMA Cheats | Cloud Hardware Path',
     description:
-      'Valorant Cloud DMA: remote hardware onboarding apart from Lite/Pro. Run the compatibility scan, then. Radar, ESP, and aim modules in plain English.',
-    h1: 'Valorant DMA Cheats — Cloud Radar & ESP Setup',
+      'Escape from Tarkov Cloud DMA: remote hardware onboarding apart from Lite/Pro. Run the compatibility scan, then follow portal setup on Windows PC.',
+    h1: 'Escape from Tarkov DMA Cheats — Cloud Radar & ESP Setup',
   },
-  '/products/valorant-hacks/utilities/': {
-    title: 'Valorant Cheat Utilities | Spoofer & Skins',
+  '/products/tarkov-hacks/utilities/': {
+    title: 'Escape from Tarkov Cheat Utilities | Spoofer & Skins',
     description:
-      'Compare Valorant HWID spoofer, ban appeals, skin preview, and Cloud DMA utilities. Pick the tool that. Support tickets welcome if setup fails.',
-    h1: 'Valorant Cheat Utilities — HWID Spoofer, Appeals & Skins',
+      'Compare Escape from Tarkov HWID spoofer, ban appeals, skin preview, and Cloud DMA utilities. Pick the tool that matches your PC or cosmetic goal.',
+    h1: 'Escape from Tarkov Cheat Utilities — HWID Spoofer, Appeals & Skins',
   },
   '/blog/': {
-    title: 'Valorant Hack Guides | Loader & ESP Setup',
+    title: 'Escape from Tarkov Hack Guides | Loader & ESP Setup',
     description:
-      'Valorant loader setup, Lite vs Pro picks, Vanguard patch notes, aim tuning, and ban-risk guides for. Honest ban-risk notes for official queues.',
-    h1: 'Valorant Hack Guides — Loader, ESP & Aimbot Setup',
+      'Escape from Tarkov loader setup, Lite vs Pro picks, BattlEye patch notes, aim tuning, and ban-risk guides for Windows buyers after checkout.',
+    h1: 'Tarkov guides — Loader, ESP & aimbot setup',
   },
   '/forum/': {
-    title: 'Valorant Cheat Forum | ESP & Aimbot Talk',
+    title: 'Escape from Tarkov Cheat Forum | ESP & Aimbot Talk',
     description:
-      'Buyer threads on Valorant ESP, aim smoothing, tier picks, and loader errors after patches. Community. New here? Start at the Valorant hacks hub.',
-    h1: 'Valorant Cheat Forum — ESP, Aimbot & Loader Talk',
+      'Buyer threads on Escape from Tarkov ESP, aim smoothing, tier picks, and loader errors after patches. Community tips—not official Battlestate support.',
+    h1: 'Tarkov forum — ESP, aimbot & loader talk',
   },
   '/reviews/': {
-    title: 'Valorant Hacks Reviews | Buyer Ratings',
+    title: 'Escape from Tarkov Hacks Reviews | Buyer Ratings',
     description:
-      'Real ratings for Valorant Lite, Pro, HWID spoofer, appeals, and skin preview. See how buyers handle setup. New here? Start at the Valorant hacks hub.',
-    h1: 'Valorant Hacks Reviews — Lite, Pro & Utility Ratings',
+      'Real ratings for Escape from Tarkov Lite, Pro, HWID spoofer, appeals, and skin preview. See how buyers handle setup and patch days before you pay.',
+    h1: 'Tarkov reviews — Lite, Pro & utility ratings',
   },
   '/faq/': {
-    title: 'Valorant Cheats FAQ | Vanguard & Loader',
+    title: 'Escape from Tarkov Cheats FAQ | BattlEye & Loader',
     description:
-      'Answers on Valorant ban risk, Vanguard, Lite vs Pro, HWID tools, and post-checkout loader access. Read before you buy on hacksvalorant.net.',
-    h1: 'Valorant Cheats FAQ — Vanguard Bans, Loader & Tiers',
+      'Answers on Tarkov ban risk, BattlEye, Lite vs Pro, HWID tools, and loader access after checkout. Read before you buy on buytarkovcheats.net.',
+    h1: 'Tarkov FAQ — BattlEye bans, loader & tiers',
   },
   '/terms/': {
-    title: 'Valorant Hacks Terms | License & Refunds',
+    title: 'Escape from Tarkov Hacks Terms | License & Refunds',
     description:
-      'License, refunds, personal use, and ban-risk rules for Valorant cheat purchases on hacksvalorant.net.. Tune presets before your first ranked game.',
-    h1: 'Terms of Sale — Valorant Cheat Licenses',
+      'License, refunds, personal use, and ban-risk rules for Escape from Tarkov cheat purchases on buytarkovcheats.net. Read before you complete checkout.',
+    h1: 'Terms of Sale — Escape from Tarkov Cheat Licenses',
   },
   '/about/': {
-    title: 'About hacksvalorant.net | Valorant PC Store',
+    title: 'About buytarkovcheats.net | Escape from Tarkov PC Store',
     description:
-      'Who runs hacksvalorant.net, how we publish patch status for Valorant loaders, and where buyers get ESP and aimbot setup help. See hacksvalorant.net.',
-    h1: 'About hacksvalorant.net — Valorant Hacks & Live ESP Status',
+      'Who runs buytarkovcheats.net, how we publish patch status for Escape from Tarkov loaders, and where buyers get ESP and aimbot setup help on Windows.',
+    h1: 'About buytarkovcheats.net — Escape from Tarkov Hacks & Live ESP Status',
   },
   '/brand/': {
-    title: 'hacksvalorant.net Brand Kit | Logos & Links',
+    title: 'buytarkovcheats.net Brand Kit | Logos & Links',
     description:
-      'Official Valorant Hacks logos, canonical URLs, anchor text rules, and pillar guides for reviewers, affiliates, and. Vanguard-aware buyer notes.',
-    h1: 'Brand Kit — Link to hacksvalorant.net',
+      'Official Escape from Tarkov Hacks logos, canonical URLs, anchor text rules, and pillar guides for reviewers, affiliates, and partners citing us.',
+    h1: 'Brand Kit — Link to buytarkovcheats.net',
   },
   '/support/': {
-    title: 'Valorant Loader Support | Fix Setup Errors',
+    title: 'Escape from Tarkov Loader Support | Fix Setup Errors',
     description:
-      'Open a ticket with order ID, Windows build, and Vanguard errors. Loader delivery, HWID help, and. Hub pricing, status, and setup in one place.',
-    h1: 'Valorant Hack Support — Loader & Vanguard Setup Help',
+      'Open a ticket with order ID, Windows build, and BattlEye errors. Loader delivery, HWID help, and checkout questions for Escape from Tarkov buyers.',
+    h1: 'Tarkov support — Loader & BattlEye setup help',
   },
   '/status/': {
-    title: 'Valorant Cheat Status | ESP Online Now?',
+    title: 'Escape from Tarkov Cheat Status | ESP Online Now?',
     description:
-      'Live status for Valorant ESP, aimbot, and utilities after game or Vanguard patches. Wait for green before official. Free forum thread—join in.',
-    h1: 'Valorant Cheat Status — ESP & Aimbot Online Today?',
+      'Live status for Escape from Tarkov ESP, aimbot, and utilities after game or BattlEye patches. Wait for green before official matchmaking on PC.',
+    h1: 'Tarkov Cheat Status — Is ESP & Aimbot Online After Patches?',
   },
   '/privacy/': {
-    title: 'Privacy Policy | hacksvalorant.net',
+    title: 'Privacy Policy | buytarkovcheats.net',
     description:
-      'How hacksvalorant.net handles cookies, analytics, support tickets, and checkout partner data—and what. Appeal templates stay in the UGC utility tier.',
-    h1: 'Privacy Policy — Data on hacksvalorant.net',
+      'How buytarkovcheats.net handles cookies, analytics, support tickets, and checkout partner data—and what we never store on this domain.',
+    h1: 'Privacy Policy — Data on buytarkovcheats.net',
   },
   '/404/': {
-    title: 'Page Not Found | hacksvalorant.net',
+    title: 'Page Not Found | buytarkovcheats.net',
     description:
-      'This hacksvalorant.net URL is gone or moved. Head home for Valorant hacks, live ESP status, loader. Radar, ESP, and aim modules in plain English.',
-    h1: 'Page Not Found — Back to Valorant Hacks',
+      'This buytarkovcheats.net URL is gone or moved. Head home for Escape from Tarkov hacks, live ESP status, loader guides, or support.',
+    h1: 'Page Not Found — Back to Escape from Tarkov Hacks',
   },
-  '/go/valorant/': {
-    title: 'Checkout Valorant Hacks | Lite or Pro',
+  '/go/tarkov/': {
+    title: 'Checkout Escape from Tarkov Hacks | Lite or Pro',
     description:
-      'Secure checkout for Valorant Lite and Pro. Payment unlocks the buyer portal, loader download, and. Appeal templates stay in the UGC utility tier.',
-    h1: 'Checkout — Valorant Lite & Pro Access',
+      'Secure checkout for Escape from Tarkov Lite and Pro. Payment unlocks the buyer portal, loader download, and setup walkthrough on Windows PC.',
+    h1: 'Checkout — Escape from Tarkov Lite & Pro Access',
   },
   '/go/skin-changer/': {
-    title: 'Checkout Valorant Skin Changer',
+    title: 'Checkout Escape from Tarkov Skin Changer',
     description:
-      'Pay for Valorant skin preview utilities. Cosmetics render on your client only; portal access opens after. Read the free hacksvalorant.net guide.',
-    h1: 'Checkout — Valorant Skin Changer & Local Preview',
+      'Pay for Escape from Tarkov skin preview utilities. Cosmetics render on your client only; portal access opens after payment clears.',
+    h1: 'Checkout — Escape from Tarkov Skin Changer & Local Preview',
   },
   '/go/hwid-spoofer/': {
-    title: 'Checkout Valorant HWID Spoofer',
+    title: 'Checkout Escape from Tarkov HWID Spoofer',
     description:
-      'Buy Valorant HWID spoofer when Vanguard flagged your PC. Portal guide after checkout—use only for. External loader workflow explained clearly.',
-    h1: 'Checkout — Valorant HWID Spoofer',
+      'Buy Escape from Tarkov HWID spoofer when BattlEye flagged your PC. Portal guide after checkout—use only for hardware-level restrictions.',
+    h1: 'Checkout — Escape from Tarkov HWID Spoofer',
   },
   '/go/ugc/': {
-    title: 'Checkout Valorant Ban Appeal Tool',
+    title: 'Checkout Escape from Tarkov Ban Appeal Tool',
     description:
-      'Appeal workspace for Valorant ban cases. Templates unlock after payment; outcomes still depend on Vanguard and Riot. No undetected promises here.',
-    h1: 'Checkout — Valorant Ban Appeal & Case Templates',
+      'Appeal workspace for Escape from Tarkov ban cases. Templates unlock after payment; outcomes still depend on BattlEye and Battlestate review.',
+    h1: 'Checkout — Escape from Tarkov Ban Appeal & Case Templates',
   },
   '/go/cloud-dma/': {
-    title: 'Checkout Valorant Cloud DMA',
+    title: 'Checkout Escape from Tarkov Cloud DMA',
     description:
-      'Cloud DMA checkout separate from combat tiers. Start the onboarding scan in the buyer portal once your. Compare ESP modules before you pay today.',
-    h1: 'Checkout — Valorant Cloud DMA',
+      'Cloud DMA checkout separate from combat tiers. Start the onboarding scan in the buyer portal once your payment completes.',
+    h1: 'Checkout — Escape from Tarkov Cloud DMA',
   },
 };
 

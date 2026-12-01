@@ -31,6 +31,8 @@ interface Props {
   articlePublishedTime?: string;
   articleModifiedTime?: string;
   noindex?: boolean;
+  /** When set (e.g. forum guide mirror), canonical points here instead of the current pathname. */
+  canonicalPath?: string;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
@@ -43,10 +45,11 @@ const {
   articlePublishedTime,
   articleModifiedTime,
   noindex = false,
+  canonicalPath,
   jsonLd,
 } = Astro.props;
 
-const canonical = canonicalUrl(Astro.url.pathname, SITE_ORIGIN);
+const canonical = canonicalUrl(canonicalPath ?? Astro.url.pathname, SITE_ORIGIN);
 const metaKeywords = getMetaKeywordsForPath(Astro.url.pathname);
 const googleSiteVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION as string | undefined;
 const bingSiteVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION as string | undefined;

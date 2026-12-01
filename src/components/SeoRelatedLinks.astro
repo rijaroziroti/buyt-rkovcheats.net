@@ -16,19 +16,19 @@ interface Props {
 }
 
 const defaultLinks: LinkItem[] = [
-  { href: ROUTES.products, label: 'Shop Valorant hack products' },
-  { href: '/blog/valorant-hacks-features/', label: 'Valorant cheats list (2026)' },
-  { href: '/blog/valorant-modes-guide/', label: 'Valorant modes glossary' },
-  { href: '/products/valorant-hacks/pro/', label: 'Buy Pro ESP & script' },
-  { href: '/products/valorant-hacks/utilities/', label: 'Compare utilities' },
+  { href: ROUTES.products, label: 'Shop Escape from Tarkov hack products' },
+  { href: '/blog/tarkov-hacks-features/', label: 'Escape from Tarkov cheats list (2026)' },
+  { href: '/blog/tarkov-modes-guide/', label: 'Escape from Tarkov modes glossary' },
+  { href: '/products/tarkov-hacks/pro/', label: 'Buy Pro ESP & script' },
+  { href: '/products/tarkov-hacks/utilities/', label: 'Compare utilities' },
   { href: ROUTES.blog, label: 'Buy guides & setup tips' },
   { href: ROUTES.faq, label: 'Pre-purchase FAQ' },
   { href: ROUTES.reviews, label: 'Buyer reviews' },
 ];
 
-const { title = 'Shop Valorant hacks & guides', links = defaultLinks, class: className } =
+const { title = 'Shop Escape from Tarkov hacks & guides', links = defaultLinks, class: className } =
   Astro.props;
-const checkout = checkoutPath('valorant');
+const checkout = checkoutPath('tarkov');
 const checkoutAttrs = externalLinkProps(checkout);
 ---
 

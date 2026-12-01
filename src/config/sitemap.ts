@@ -79,6 +79,8 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
   if (path.startsWith('/forum/')) {
     const slug = forumSlugFromPath(path);
     if (!slug || !shouldIncludeForumThreadInSitemap(slug)) return undefined;
+    const mirror = forumPosts.find((p) => p.slug === slug);
+    if (mirror?.sourcePath) return undefined;
     item.priority = 0.45;
     item.changefreq = 'yearly' as SitemapChangefreq;
     item.lastmod = forumLastmod.get(path as `/forum/${string}/`) ?? buildDate;

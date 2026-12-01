@@ -15,7 +15,7 @@ import Icon from './icons/Icon.astro';
 import SlideRevealButton from './SlideRevealButton.astro';
 import BurgerMorphIcon from './BurgerMorphIcon.astro';
 import BrandCorner from './BrandCorner.astro';
-import { SITE_MARK_IMAGE, SITE_NAV_MARK } from '../config/site';
+import { SITE_WORDMARK } from '../config/site';
 
 import type { IconName } from './icons/types';
 
@@ -28,7 +28,7 @@ const navIcons: Record<string, IconName> = {
   Support: 'navSupport',
 };
 
-const purchaseUrl = checkoutPath('valorant');
+const purchaseUrl = checkoutPath('tarkov');
 const purchaseLink = externalLinkProps(purchaseUrl);
 ---
 
@@ -75,19 +75,11 @@ const purchaseLink = externalLinkProps(purchaseUrl);
           <SheetHeader>
             <p class:list={[sheetTitle(), 'flex items-center gap-2']}>
               <img
-                src={SITE_NAV_MARK}
+                src={SITE_WORDMARK}
                 alt=""
-                width={40}
-                height={40}
-                class="size-9 shrink-0 object-contain"
-                aria-hidden="true"
-              />
-              <img
-                src={SITE_MARK_IMAGE}
-                alt=""
-                width={400}
-                height={120}
-                class="brand-wordmark h-8 w-auto max-w-[9.5rem] shrink-0 object-contain object-left"
+                width={960}
+                height={480}
+                class="brand-wordmark h-11 w-auto max-w-[min(85vw,22rem)] shrink-0 object-contain object-left"
                 aria-hidden="true"
               />
               <span class="sr-only">{t.site.name}</span>

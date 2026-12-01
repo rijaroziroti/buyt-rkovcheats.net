@@ -6,17 +6,17 @@ export default {
     try {
       const url = new URL(request.url);
 
-      if (url.protocol === 'http:' && (url.hostname === 'hacksvalorant.net' || url.hostname === 'www.hacksvalorant.net')) {
+      if (url.protocol === 'http:' && (url.hostname === 'buytarkovcheats.net' || url.hostname === 'www.buytarkovcheats.net')) {
         const target = new URL(request.url);
         target.protocol = 'https:';
-        target.hostname = 'hacksvalorant.net';
+        target.hostname = 'buytarkovcheats.net';
         return Response.redirect(target.toString(), 301);
       }
 
-      if (url.hostname === 'www.hacksvalorant.net') {
+      if (url.hostname === 'www.buytarkovcheats.net') {
         const target = new URL(request.url);
         target.protocol = 'https:';
-        target.hostname = 'hacksvalorant.net';
+        target.hostname = 'buytarkovcheats.net';
         return Response.redirect(target.toString(), 301);
       }
 

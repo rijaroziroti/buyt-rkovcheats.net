@@ -26,18 +26,18 @@ export function websiteSchema() {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     '@id': `${SITE_ORIGIN}/#website`,
-    name: 'Valorant Hacks',
+    name: 'Escape from Tarkov Hacks',
     url: `${SITE_ORIGIN}/`,
     inLanguage: 'en-US',
     description:
-      'Valorant hacks for PC: ESP, radar, Lite and Pro loaders, status updates, and setup guides at hacksvalorant.net.',
+      'Escape from Tarkov hacks for PC: ESP, radar, Lite and Pro loaders, status updates, and setup guides at buytarkovcheats.net.',
     publisher: { '@id': `${SITE_ORIGIN}/#organization` },
   };
 }
 
 const ORGANIZATION_KNOWS_ABOUT = [
-  'Valorant',
-  'Riot Vanguard',
+  'Escape from Tarkov',
+  'BattlEye',
   'ESP overlays',
   'Game cheats',
   'PC gaming utilities',
@@ -50,8 +50,8 @@ export function organizationSchema() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     '@id': `${SITE_ORIGIN}/#organization`,
-    name: 'Valorant Hacks',
-    alternateName: ['hacksvalorant.net', 'Valorant Cheats'],
+    name: 'Escape from Tarkov Hacks',
+    alternateName: ['buytarkovcheats.net', 'Escape from Tarkov Cheats'],
     url: `${SITE_ORIGIN}/`,
     logo: {
       '@type': 'ImageObject',
@@ -83,7 +83,7 @@ export function collectionPageSchema(input: { name: string; description: string;
     inLanguage: 'en-US',
     isPartOf: {
       '@type': 'WebSite',
-      name: 'Valorant Hacks',
+      name: 'Escape from Tarkov Hacks',
       url: `${SITE_ORIGIN}/`,
     },
   };
@@ -102,7 +102,7 @@ export function webPageSchema(input: { name: string; description: string; url: s
     isPartOf: {
       '@type': 'WebSite',
       '@id': `${SITE_ORIGIN}/#website`,
-      name: 'Valorant Hacks',
+      name: 'Escape from Tarkov Hacks',
       url: `${SITE_ORIGIN}/`,
     },
   };
@@ -159,7 +159,7 @@ export function discussionForumPostingSchema(input: {
     isPartOf: {
       '@type': 'CollectionPage',
       '@id': `${canonicalUrl('/forum/')}#webpage`,
-      name: 'Valorant Hacks Forum — Discussions & Tips',
+      name: 'Escape from Tarkov Hacks Forum — Discussions & Tips',
       url: canonicalUrl('/forum/'),
     },
   };
@@ -172,7 +172,7 @@ function offerUrl(path: string): string {
 
 const productOfferSeller = {
   '@type': 'Organization' as const,
-  name: 'Valorant Hacks',
+  name: 'Escape from Tarkov Hacks',
 };
 
 function productOffersBlock(productSlug: string, checkoutUrl: string) {
@@ -220,7 +220,7 @@ export function productSchema(input: {
     sku: input.sku ?? input.url.replace(/\//g, '-'),
     brand: {
       '@type': 'Brand',
-      name: 'Valorant Hacks',
+      name: 'Escape from Tarkov Hacks',
     },
     ...(input.image ? { image: absoluteAssetUrl(input.image) } : {}),
     offers: productOffersBlock(input.productSlug, input.offerUrl),
@@ -270,12 +270,12 @@ export function articleSchema(input: {
     author: {
       '@type': 'Organization',
       '@id': `${SITE_ORIGIN}/#organization`,
-      name: 'Valorant Hacks',
+      name: 'Escape from Tarkov Hacks',
     },
     publisher: {
       '@type': 'Organization',
       '@id': `${SITE_ORIGIN}/#organization`,
-      name: 'Valorant Hacks',
+      name: 'Escape from Tarkov Hacks',
       logo: {
         '@type': 'ImageObject',
         url: absoluteAssetUrl(SITE_LOGO),
@@ -284,7 +284,7 @@ export function articleSchema(input: {
     isPartOf: {
       '@type': 'Blog',
       '@id': `${canonicalUrl('/blog/')}#blog`,
-      name: 'Valorant Cheat Guides',
+      name: 'Escape from Tarkov Cheat Guides',
       url: canonicalUrl('/blog/'),
     },
     mainEntityOfPage: {
@@ -301,9 +301,9 @@ export function useCodesHowToSchema() {
     '@context': 'https://schema.org',
     '@type': 'HowTo',
     '@id': `${pageUrl}#howto`,
-    name: 'Set up Valorant hacks after checkout',
+    name: 'Set up Escape from Tarkov hacks after checkout',
     description:
-      'Complete checkout, open the buyer portal, download the loader, test in The Range, confirm live status, then queue Unrated.',
+      'Complete checkout, open the buyer portal, download the loader, test in the shooting range, confirm live status, then enter a raid.',
     url: pageUrl,
     inLanguage: 'en-US',
     step: [
@@ -328,20 +328,20 @@ export function useCodesHowToSchema() {
       {
         '@type': 'HowToStep',
         position: 4,
-        name: 'Test in The Range',
-        text: 'Load a conservative preset, confirm ESP or aim modules in The Range, and adjust hotkeys before matchmaking.',
+        name: 'Test in the shooting range',
+        text: 'Load a conservative preset, confirm ESP or aim modules in the shooting range, and adjust hotkeys before matchmaking.',
       },
       {
         '@type': 'HowToStep',
         position: 5,
         name: 'Check live status',
-        text: 'Confirm the status banner on hacksvalorant.net is online for your tier before launching into Competitive or Unrated.',
+        text: 'Confirm the status banner on buytarkovcheats.net is online for your tier before launching into PMC or Scav raids.',
       },
       {
         '@type': 'HowToStep',
         position: 6,
         name: 'Queue with realistic settings',
-        text: 'Start in training or Deathmatch or private customs, avoid rage presets, and read the ban risk guide before stacking loud settings in pubs.',
+        text: 'Start in training or offline practice or private customs, avoid rage presets, and read the ban risk guide before stacking loud settings in pubs.',
       },
     ],
   };

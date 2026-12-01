@@ -30,10 +30,10 @@
 }
 
 .section-header__eyebrow {
-  margin: 0 0 0.625rem;
-  font-size: 0.6875rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
+  margin: 0 0 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--primary);
 }
@@ -422,7 +422,7 @@ html.dark a.nav-link[data-nav-link]:hover .icon-app {
   color: var(--primary-foreground);
 }
 
-/* Navbar corner: logo only; Valorant Hacks text slides out on hover — no pill frame */
+/* Navbar corner: logo only; Escape from Tarkov Hacks text slides out on hover — no pill frame */
 .brand-corner {
   position: relative;
   z-index: 60;
@@ -481,6 +481,15 @@ html.dark a.nav-link[data-nav-link]:hover .icon-app {
   pointer-events: none;
 }
 
+.brand-corner__wordmark {
+  display: block;
+  flex-shrink: 0;
+  object-fit: contain;
+  object-position: left center;
+  filter: drop-shadow(0 1px 3px color-mix(in oklch, black 35%, transparent));
+  pointer-events: none;
+}
+
 .brand-wordmark {
   image-rendering: auto;
   filter: drop-shadow(0 1px 2px color-mix(in oklch, black 30%, transparent));
@@ -494,20 +503,31 @@ html.dark a.nav-link[data-nav-link]:hover .icon-app {
   border: none;
   background: transparent;
   box-shadow: none;
-  color: var(--foreground);
   opacity: 0;
   overflow: hidden;
   white-space: nowrap;
   pointer-events: none;
+  letter-spacing: 0.06em;
+  transform: translateX(-0.35rem);
   transition:
-    opacity 0.2s ease,
-    max-width 0.28s ease;
+    opacity 0.22s ease,
+    max-width 0.32s ease,
+    transform 0.32s ease;
+}
+
+.brand-corner__title-lead {
+  color: var(--foreground);
+}
+
+.brand-corner__title-accent {
+  color: var(--primary);
 }
 
 .brand-corner:hover .brand-corner__title,
 .brand-corner:focus-visible .brand-corner__title {
   opacity: 1;
-  max-width: min(11rem, 48vw);
+  max-width: min(12.5rem, 52vw);
+  transform: translateX(0);
   pointer-events: auto;
 }
 
@@ -520,7 +540,8 @@ html.dark a.nav-link[data-nav-link]:hover .icon-app {
   .brand-corner:active .brand-corner__title,
   .brand-corner.brand-corner--show-title .brand-corner__title {
     opacity: 1;
-    max-width: min(11rem, 48vw);
+    max-width: min(12.5rem, 52vw);
+    transform: translateX(0);
   }
 }
 

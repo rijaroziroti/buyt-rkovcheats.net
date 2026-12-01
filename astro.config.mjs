@@ -6,7 +6,7 @@ import { loadDotEnv } from './scripts/load-dotenv.mjs';
 
 loadDotEnv();
 
-const siteOrigin = (process.env.SITE_ORIGIN || 'https://hacksvalorant.net').replace(/\/$/, '');
+const siteOrigin = (process.env.SITE_ORIGIN || 'https://buytarkovcheats.net').replace(/\/$/, '');
 
 export default defineConfig({
   site: siteOrigin,

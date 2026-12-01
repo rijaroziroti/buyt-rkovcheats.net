@@ -8,28 +8,28 @@ export const humanSeoSectionsBySlug: Record<string, BlogBlock[]> = {
     { type: 'h2', text: 'What people actually mean by “cheat codes”' },
     {
       type: 'p',
-      text: 'Google mixes up The Range tricks, old promo codes, and paid PC loaders. Dev toggles do not carry into live matchmaking. For ranked queues you need the portal loader and a tier with ESP. Check [products](/products/valorant-hacks/) and [status](/status/) first.',
+      text: 'Search mixes up hideout range tricks, expired promos, and paid PC loaders. Nothing from a local debug session carries into live matchmaking. For real raids you need the portal loader and a tier with ESP. Check [products](/products/tarkov-hacks/) and [status](/status/) first.',
     },
   ],
   'client-tips': [
-    { type: 'h2', text: 'Practice lobbies vs real matchmaking' },
+    { type: 'h2', text: 'Practice vs live servers' },
     {
       type: 'p',
-      text: 'The Range helps your crosshair. It does not teach flanks or spike timing reads. When you keep dying blind, you usually pick Lite. When you lose trades you should win, you look at Pro. Try a quiet Unrated match before you grind Competitive.',
+      text: 'The hideout range only checks whether your crosshair moves. It does not teach sound cues or extract timing. If you die to players you never saw, Lite is the usual fix. If you lose fair fights, look at Pro. Test one quiet live raid before you grind dailies.',
     },
   ],
   'use-codes': [
     { type: 'h2', text: 'After checkout, do this once' },
     {
       type: 'p',
-      text: 'Log into the portal, grab the newest loader, load a conservative preset, test in The Range, then peek at the green [status banner](/status/). Turn off RGB apps and extra capture tools on the first launch. Add one module back at a time if Vanguard acts up.',
+      text: 'Log into the portal, grab the newest loader, load a conservative preset, test offline or in the range, then check the green [status banner](/status/). Turn off RGB apps and extra capture tools on the first launch. Add one module back at a time if BattlEye acts up.',
     },
   ],
   features: [
-    { type: 'h2', text: 'What each module is for in a real match' },
+    { type: 'h2', text: 'What each module is for in a real raid' },
     {
       type: 'p',
-      text: 'Lite is mostly seeing: players, spike timers, radar. Pro adds fight help: aim assist, recoil help, triggerbot if you enable it. HWID, appeals, and skins are separate checkouts. A spoofer does not undo a normal account ban.',
+      text: 'Lite is mostly seeing: players, extracts, radar. Pro adds fight help: aimbot, soft aim, recoil help, triggerbot if you enable it. HWID, appeals, and skins are separate checkouts. A spoofer does not undo a normal account ban.',
     },
     { type: 'h2', text: 'Aimbot vs ESP vs wallhack' },
     {
@@ -38,10 +38,10 @@ export const humanSeoSectionsBySlug: Record<string, BlogBlock[]> = {
     },
   ],
   'console-cmds': [
-    { type: 'h2', text: 'Debug notes are not Unrated wallhacks' },
+    { type: 'h2', text: 'Debug notes are not live wallhacks' },
     {
       type: 'p',
-      text: 'Host tools only work when you control the lobby. They will not show enemy agents in live Competitive. For live PC play, plan on Lite or Pro and updates from your portal after each patch.',
+      text: 'Offline and local tools only work when you control the session. They will not show other PMCs on live servers. For live PC play, plan on Lite or Pro and updates from your portal after each patch.',
     },
   ],
   'lite-vs-pro': [
@@ -55,81 +55,65 @@ export const humanSeoSectionsBySlug: Record<string, BlogBlock[]> = {
     { type: 'h2', text: 'Aim settings that do not scream bot' },
     {
       type: 'p',
-      text: 'Small FOV, high smoothing, body aim first. Maxed sliders show up fast on Vandal bursts. Save an Unrated preset and only tighten after a few Range sessions.',
+      text: 'Small FOV, high smoothing, body aim first. Maxed sliders show up fast on full-auto bursts. Save one raid preset and only tighten after a few range sessions.',
     },
     {
       type: 'p',
-      text: 'Triggerbot is optional. It shoots when your crosshair touches a hitbox. Most folks leave it off at first. If you use it, add delay and test in The Range before late-round fights.',
-    },
-  ],
-  esp: [
-    { type: 'h2', text: 'Map hack, box ESP, and health bars' },
-    {
-      type: 'p',
-      text: 'Map hack here means Lite player ESP plus 2D radar. Boxes and skeletons cover angles; health bars tell you when to swing. Utility tags tie to the [utility ESP guide](/blog/valorant-ability-esp/).',
-    },
-    { type: 'h2', text: 'ESP that does not drown your screen' },
-    {
-      type: 'p',
-      text: 'Run distance, health, and one utility filter you care about. Skip painting every dropped gun. Match your overlay to what you actually call out to your duo.',
-    },
-    {
-      type: 'p',
-      text: 'Lots of people google “radar hack” and mean the 2D top-down map on Lite. Cap range so Ascent mid does not look like a light show, then tweak from there.',
+      text: 'Triggerbot is optional. It shoots when your crosshair touches a hitbox. Most folks leave it off at first. If you use it, add delay and test offline before late-raid fights.',
     },
   ],
   fov: [
     { type: 'h2', text: 'A little extra FOV goes a long way' },
     {
       type: 'p',
-      text: 'A small bump helps on wide sightlines. Go too wide and your stream VOD looks wrong. Set it once in The Range and stop fiddling.',
+      text: 'A small bump helps on wide sightlines. Go too wide and your stream VOD looks wrong. Set it once in the range and stop fiddling.',
     },
   ],
   skins: [
     { type: 'h2', text: 'Skins without buying combat tiers' },
     {
       type: 'p',
-      text: 'Skin preview is on your screen only. Teammates still see your real inventory. Good for browsing before you spend VP. Separate checkout from Lite and Pro.',
+      text: 'Skin preview is on your screen only. Teammates still see your real loadout. Good for browsing before you spend. Separate checkout from Lite and Pro.',
     },
   ],
   'security-patch': [
-    { type: 'h2', text: 'Vanguard updates and “undetected” ads' },
+    { type: 'h2', text: 'BattlEye updates and “undetected” ads' },
     {
       type: 'p',
-      text: 'Patch week spikes searches for Valorant anticheat updates and undetected hacks. We only post status. If a build is yellow, wait. Undetected is marketing, not a warranty.',
+      text: 'Patch week sends everyone hunting anticheat news and “undetected” claims. We only post status. If a build is yellow, wait. Undetected is marketing, not a warranty.',
     },
     { type: 'h2', text: 'Patch day routine' },
     {
       type: 'p',
-      text: 'Valorant or Vanguard update? Assume yesterday’s build is dead. Hit [status](/status/), wait for green, download fresh, test in The Range, then queue Unrated. Skipping that is how support tickets start.',
+      text: 'Tarkov or BattlEye update? Assume yesterday’s build is dead. Hit [status](/status/), wait for green, download fresh, test offline, then enter a raid. Skipping that is how support tickets start.',
     },
   ],
   hwid: [
     { type: 'h2', text: 'Hardware ban vs account ban' },
     {
       type: 'p',
-      text: 'New account works on laptop but not desktop? That smells like hardware flag. Follow the spoofer checklist step by step. Pair with [ban appeals](/products/valorant-hacks/ugc/) if you are filing evidence too.',
+      text: 'New account works on laptop but not desktop? That smells like a hardware flag. Follow the spoofer checklist step by step. Pair with [ban appeals](/products/tarkov-hacks/ugc/) if you are filing evidence too.',
     },
   ],
   'buy-guide': [
     { type: 'h2', text: 'Buy without sketchy links' },
     {
       type: 'p',
-      text: 'One site, [reviews](/reviews/) if you want, Lite vs Pro on the [hub](/products/valorant-hacks/), pay through checkout, download only from the portal. Real shops post status when patches drop.',
+      text: 'One site, [reviews](/reviews/) if you want, Lite vs Pro on the [hub](/products/tarkov-hacks/), pay through checkout, download only from the portal. Real shops post status when patches drop.',
     },
   ],
   bones: [
     { type: 'h2', text: 'Head vs body on your mains' },
     {
       type: 'p',
-      text: 'Head for Op picks; body for Vandal sprays. Pro lets you save per gun. Do that instead of one global rage preset.',
+      text: 'Head for single shots; body for full-auto sprays. Pro lets you save per gun. Do that instead of one global rage preset.',
     },
   ],
   'security-error': [
-    { type: 'h2', text: 'Vanguard errors are not always bans' },
+    { type: 'h2', text: 'BattlEye errors are not always bans' },
     {
       type: 'p',
-      text: '“Failed to initialize” is often a busted install or antivirus blocking stuff. Fix Vanguard and Valorant first. Save HWID tools for when every login fails on the same PC.',
+      text: '“Failed to initialize” is often a busted install or antivirus blocking stuff. Fix BattlEye and Tarkov first. Save HWID tools for when every login fails on the same PC.',
     },
   ],
   external: [
@@ -146,44 +130,58 @@ export const humanSeoSectionsBySlug: Record<string, BlogBlock[]> = {
       text: 'Record 30 seconds in OBS, watch it back, fix capture if boxes show. Stream-proof helps but you still check. Dual PC setups behave different from single PC.',
     },
   ],
-  'valorant-esp-explained': [
+  'tarkov-esp-explained': [
+    { type: 'h2', text: 'Map hack, box ESP, and health bars' },
+    {
+      type: 'p',
+      text: 'Map hack here means Lite player ESP plus 2D radar. Boxes and skeletons cover angles; health bars tell you when to swing. Loot tags tie to the [loot ESP guide](/blog/tarkov-loot-esp/).',
+    },
     { type: 'h2', text: 'Player ESP in plain words' },
     {
       type: 'p',
-      text: 'Boxes show angles. Distance stops you chasing ghosts. Health tells you when to swing. Start dim on Unrated; neon skeletons are for clips, not long sessions.',
+      text: 'Boxes show angles. Distance stops you chasing ghosts. Health tells you when to swing. Start dim in live raids; neon skeletons are for clips, not long sessions.',
     },
-  ],
-  'valorant-ability-esp': [
-    { type: 'h2', text: 'Utility ESP and weapon reads' },
+    { type: 'h2', text: 'ESP that does not drown your screen' },
     {
       type: 'p',
-      text: 'Utility ESP filters molly timers, tripwires, and dropped weapons you care about. Same Lite filters as spike and ability tags.',
+      text: 'Run distance, health, and one loot filter you care about. Skip painting every dropped gun. Match your overlay to what you actually call out to your duo.',
+    },
+    {
+      type: 'p',
+      text: 'Lots of people google “radar hack” and mean the 2D top-down map on Lite. Cap range so Customs mid does not look like a light show, then tweak from there.',
+    },
+  ],
+  'tarkov-loot-esp': [
+    { type: 'h2', text: 'Loot ESP and container reads' },
+    {
+      type: 'p',
+      text: 'Loot ESP filters crates, extracts, and gear you care about. Same Lite filters as container and quest callouts.',
     },
     { type: 'h2', text: 'Filters that actually help' },
     {
       type: 'p',
-      text: 'Keep kits you run and the utility you track. Mute the rest. Spike timers matter more than loot spam in clutch rounds.',
+      text: 'Keep kits you run and the loot you track. Mute the rest. Extract timing matters more than spamming every item on the map.',
     },
   ],
-  'valorant-modes-guide': [
+  'tarkov-modes-guide': [
     { type: 'h2', text: 'Different modes, different presets' },
     {
       type: 'p',
-      text: 'Unrated wants wider info because flanks show up often. Competitive lobbies want a lighter overlay. Copy your Competitive preset for ranked and trim the junk.',
+      text: 'PMC raids want tighter boxes; Scav runs can run a lighter overlay. Copy your main preset and trim junk before you swap modes.',
     },
   ],
   'ban-risk-official': [
     { type: 'h2', text: 'Straight talk on bans' },
     {
       type: 'p',
-      text: 'Vanguard, reports, and manual review all happen. Nobody can promise safety. Low settings, fresh builds, and staying off when status is red is the boring stuff that actually helps.',
+      text: 'BattlEye, reports, and manual review all happen. Nobody can promise safety. Low settings, fresh builds, and staying off when status is red is the boring stuff that actually helps.',
     },
   ],
-  'compare-valorant-hacks': [
-    { type: 'h2', text: 'Best hacks 2026 and real prices' },
+  'compare-tarkov-hacks': [
+    { type: 'h2', text: 'Prices you can verify' },
     {
       type: 'p',
-      text: 'Best Valorant hacks 2026 means modules you can verify on our hub, not a random YouTube tier list. Prices show on product cards before checkout.',
+      text: '“Best Tarkov hacks 2026” should mean modules you can verify on our hub, not a random YouTube tier list. Prices show on product cards before checkout.',
     },
     { type: 'h2', text: 'How to compare shops' },
     {
@@ -194,20 +192,20 @@ export const humanSeoSectionsBySlug: Record<string, BlogBlock[]> = {
       type: 'p',
       text: 'Cloud DMA is a different path from Lite/Pro. Most players start with combat tiers and check status like a habit.',
     },
-    { type: 'h2', text: 'Feature names that overlap in SERPs' },
+    { type: 'h2', text: 'Feature names that overlap in search' },
     {
       type: 'p',
-      text: 'Before you pay for Pro because you only wanted boxes on screen, read the [aimbot vs ESP vs wallhack FAQ](/faq/) — it maps search jargon to Lite and Pro modules.',
+      text: 'Before you pay for Pro when you only wanted boxes on screen, read the [aimbot vs ESP vs wallhack FAQ](/faq/). It maps search jargon to Lite and Pro modules.',
     },
   ],
   'script-limits': [
     { type: 'h2', text: 'Do not crank everything' },
     {
       type: 'p',
-      text: 'Huge FOV and zero smoothing look wrong on killcams. Write down your hotkeys so you do not toggle the wrong thing mid fight. The Range beats guessing.',
+      text: 'Huge FOV and zero smoothing look wrong on death screens and clips. Write down your hotkeys so you do not toggle the wrong thing mid-fight. The range beats guessing.',
     },
   ],
-  'valorant-hacks-features': [
+  'tarkov-hacks-features': [
     { type: 'h2', text: 'Cheat list at a glance' },
     {
       type: 'p',

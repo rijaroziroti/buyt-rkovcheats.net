@@ -1,10 +1,10 @@
-import { CHECKOUT_URLS, VALORANT_CHECKOUT_URL } from './checkout-redirects.mjs';
+import { CHECKOUT_URLS, TARKOV_CHECKOUT_URL } from './checkout-redirects.mjs';
 
 /** Partner checkout destinations (affiliate). */
 export const CHECKOUT = CHECKOUT_URLS;
 
 /** All Get access / Buy CTAs use this URL. */
-export const PRIMARY_CHECKOUT_URL = VALORANT_CHECKOUT_URL;
+export const PRIMARY_CHECKOUT_URL = TARKOV_CHECKOUT_URL;
 
 /** @deprecated Use PRIMARY_CHECKOUT_URL */
 export const ZADEYO_CHECKOUT_URL = PRIMARY_CHECKOUT_URL;
@@ -13,7 +13,7 @@ export type CheckoutProduct = keyof typeof CHECKOUT;
 
 /** URL slug for /go/[slug]/ checkout redirect pages. */
 export const CHECKOUT_SLUGS: Record<CheckoutProduct, string> = {
-  valorant: 'valorant',
+  tarkov: 'tarkov',
   skinChanger: 'skin-changer',
   hwidSpoofer: 'hwid-spoofer',
   ugc: 'ugc',
@@ -25,22 +25,22 @@ export const CHECKOUT_SLUG_TO_PRODUCT = Object.fromEntries(
 ) as Record<string, CheckoutProduct>;
 
 /** Partner checkout URL for visible “Get access” / buy CTAs (same tab — no target=_blank). */
-export function checkoutPath(product: CheckoutProduct = 'valorant'): string {
+export function checkoutPath(product: CheckoutProduct = 'tarkov'): string {
   return CHECKOUT[product];
 }
 
 /** Internal /go/* path (blog links, bookmarks); 302 via public/_redirects. */
-export function checkoutRedirectPath(product: CheckoutProduct = 'valorant'): string {
+export function checkoutRedirectPath(product: CheckoutProduct = 'tarkov'): string {
   return `/go/${CHECKOUT_SLUGS[product]}/`;
 }
 
 /** Alias used by /go/[slug] static redirect pages. */
-export function checkoutExternalUrl(product: CheckoutProduct = 'valorant'): string {
+export function checkoutExternalUrl(product: CheckoutProduct = 'tarkov'): string {
   return CHECKOUT[product];
 }
 
 /** Default product checkout redirect (replaces legacy Support CTAs). */
-export const PRIMARY_CHECKOUT_PATH = checkoutPath('valorant');
+export const PRIMARY_CHECKOUT_PATH = checkoutPath('tarkov');
 
 /** Map internal product slugs to checkout redirect paths. */
 export function checkoutForSlug(slug: string): string {
@@ -57,7 +57,7 @@ export function checkoutForSlug(slug: string): string {
     case 'lite':
     case 'pro':
     default:
-      return checkoutPath('valorant');
+      return checkoutPath('tarkov');
   }
 }
 
@@ -93,8 +93,13 @@ export function resolveCheckoutHref(href: string): string {
   if (href.includes('%2Fproducts%2Fcloud-dma') || href.includes('/products/cloud-dma')) {
     return checkoutPath('cloudDma');
   }
-  if (href.includes('%2Fproducts%2Fvalorant') || href.includes('/products/valorant')) {
-    return checkoutPath('valorant');
+  if (
+    href.includes('%2Fproducts%2Fescape-from-tarkov') ||
+    href.includes('/products/escape-from-tarkov') ||
+    href.includes('%2Fproducts%2Ftarkov') ||
+    href.includes('/products/tarkov')
+  ) {
+    return checkoutPath('tarkov');
   }
 
   return href;

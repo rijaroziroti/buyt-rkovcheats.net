@@ -1,27 +1,29 @@
 ---
-import { SITE_NAV_MARK } from '../config/site';
+import { SITE_WORDMARK } from '../config/site';
 import { t } from '../i18n';
 ---
 
 <a href="/" class="brand-corner" data-brand-corner aria-label={t.ui.homeAria}>
   <span class="brand-corner__shell">
     <img
-      src={SITE_NAV_MARK}
+      src={SITE_WORDMARK}
       alt=""
       aria-hidden="true"
-      width={40}
-      height={40}
-      class="brand-corner__mark"
+      width={960}
+      height={480}
+      class="brand-corner__wordmark h-11 w-auto max-w-[min(72vw,17.5rem)] shrink-0 object-contain object-left sm:h-12 sm:max-w-[21rem] lg:h-[3.25rem] lg:max-w-[24rem]"
       draggable="false"
       loading="eager"
       decoding="async"
       fetchpriority="high"
     />
     <span
-      class="brand-corner__title font-[family-name:var(--font-heading)] text-xs font-bold uppercase tracking-wider sm:text-sm"
+      class="brand-corner__title font-[family-name:var(--font-heading)] text-sm font-bold uppercase tracking-wide sm:text-base"
       aria-hidden="true"
     >
-      Valorant <span class="text-primary">Hacks</span>
+      <span class="brand-corner__title-lead">Tarkov</span>
+      <span class="brand-corner__title-accent"> Cheats</span>
     </span>
+    <span class="sr-only">{t.site.name}</span>
   </span>
 </a>

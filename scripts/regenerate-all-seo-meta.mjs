@@ -11,127 +11,127 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 /** @type {Record<string, { title: string; description: string }>} */
 const META = {
   '/': {
-    title: 'Valorant Hacks 2026 | ESP, Aimbot & Radar PC',
+    title: 'Escape from Tarkov Hacks 2026 | Loot ESP, Aimbot PC',
     description:
-      'Buy Valorant hacks on PC: ESP, wallhack, 2D radar, and Pro soft aim. Compare Lite vs Pro, read live Vanguard status, then loader setup.',
+      'Buy Escape from Tarkov hacks on PC: ESP, wallhack, 2D radar, and Pro soft aim. Compare Lite vs Pro, read live BattlEye status, then loader setup.',
   },
   '/404/': {
-    title: 'Page Not Found | hacksvalorant.net',
+    title: 'Page Not Found | buytarkovcheats.net',
     description:
-      'This hacksvalorant.net URL is gone or moved. Head home for Valorant hacks, live ESP status, loader guides, or support.',
+      'This buytarkovcheats.net URL is gone or moved. Head home for Escape from Tarkov hacks, live ESP status, loader guides, or support.',
   },
   '/about/': {
-    title: 'About hacksvalorant.net | Valorant PC Store',
+    title: 'About buytarkovcheats.net | Escape from Tarkov PC Store',
     description:
-      'Who runs hacksvalorant.net, how we publish patch status for Valorant loaders, and where buyers get ESP and aimbot setup help on Windows.',
+      'Who runs buytarkovcheats.net, how we publish patch status for Escape from Tarkov loaders, and where buyers get ESP and aimbot setup help on Windows.',
   },
-  '/products/valorant-hacks/': {
-    title: 'Buy Valorant Hacks | Compare Lite & Pro 2026',
+  '/products/tarkov-hacks/': {
+    title: 'Buy Escape from Tarkov Hacks | Compare Lite & Pro 2026',
     description:
-      'Shop Valorant hacks: Lite ESP, Pro aimbot, HWID spoofer, and skin utilities on one hub. See modules, live status, and prices before checkout.',
+      'Shop Tarkov hacks: Lite ESP, Pro aimbot, HWID spoofer, and skin utilities on one hub. See live status, module lists, and prices before checkout.',
   },
-  '/products/valorant-hacks/lite/': {
-    title: 'Valorant ESP & Wallhack | Lite Radar Hack',
+  '/products/tarkov-hacks/lite/': {
+    title: 'Escape from Tarkov ESP & Wallhack | Lite Radar Hack',
     description:
-      'Valorant Lite: player ESP, wallhack boxes, health bars, utility tags, and 2D radar for Unrated. Check live status before you buy.',
+      'Escape from Tarkov Lite: player ESP, wallhack boxes, health bars, utility tags, and 2D radar for online raid. Check live status before you buy.',
   },
-  '/products/valorant-hacks/pro/': {
-    title: 'Valorant Aimbot & ESP | Pro Soft Aim Hack',
+  '/products/tarkov-hacks/pro/': {
+    title: 'Escape from Tarkov Aimbot & ESP | Pro Soft Aim Hack',
     description:
-      'Valorant Pro adds soft aim, triggerbot, and recoil help on top of full Lite ESP. Built for Competitive and Unrated—verify status first.',
+      'Escape from Tarkov Pro adds soft aim, triggerbot, and recoil help on top of full Lite ESP. Built for PMC and Scav raids—verify status first.',
   },
-  '/products/valorant-hacks/hwid-spoofer/': {
-    title: 'Valorant HWID Spoofer | Fix Vanguard HWID Ban',
+  '/products/tarkov-hacks/hwid-spoofer/': {
+    title: 'Escape from Tarkov HWID Spoofer | Fix BattlEye HWID Ban',
     description:
-      'Hardware flagged after a Vanguard ban? Valorant HWID spoofer with portal steps for Windows 10/11—not for account-only restrictions.',
+      'Hardware flagged after a BattlEye ban? Escape from Tarkov HWID spoofer with portal steps for Windows 10/11—not for account-only restrictions.',
   },
-  '/products/valorant-hacks/ugc/': {
-    title: 'Valorant Ban Appeal Tool | Case Templates',
+  '/products/tarkov-hacks/ugc/': {
+    title: 'Escape from Tarkov Ban Appeal Tool | Case Templates',
     description:
-      'Organize Valorant ban appeals with templates and case notes. Helps you file evidence; outcomes still depend on Riot and Vanguard review.',
+      'Organize Tarkov ban appeals with templates and case notes. File evidence faster—outcomes still depend on Battlestate and BattlEye.',
   },
-  '/products/valorant-hacks/unlock-all/': {
-    title: 'Valorant Skin Changer | Local Gun Preview',
+  '/products/tarkov-hacks/unlock-all/': {
+    title: 'Escape from Tarkov Skin Changer | Local Gun Preview',
     description:
-      'Preview Valorant skins and gun buddies on your client only. Teammates see real loadouts. Standalone cosmetic checkout from the hub.',
+      'Preview Escape from Tarkov skins and gun buddies on your client only. Teammates see real loadouts. Standalone cosmetic checkout from the hub.',
   },
-  '/products/valorant-hacks/cloud-dma/': {
-    title: 'Valorant DMA Cheats | Cloud Hardware Path',
+  '/products/tarkov-hacks/cloud-dma/': {
+    title: 'Escape from Tarkov DMA Cheats | Cloud Hardware Path',
     description:
-      'Valorant Cloud DMA: remote hardware onboarding apart from Lite/Pro. Run the compatibility scan, then follow portal setup on Windows PC.',
+      'Escape from Tarkov Cloud DMA: remote hardware onboarding apart from Lite/Pro. Run the compatibility scan, then follow portal setup on Windows PC.',
   },
-  '/products/valorant-hacks/utilities/': {
-    title: 'Valorant Cheat Utilities | Spoofer & Skins',
+  '/products/tarkov-hacks/utilities/': {
+    title: 'Escape from Tarkov Cheat Utilities | Spoofer & Skins',
     description:
-      'Compare Valorant HWID spoofer, ban appeals, skin preview, and Cloud DMA utilities. Pick the tool that matches your PC or cosmetic goal.',
+      'Compare Escape from Tarkov HWID spoofer, ban appeals, skin preview, and Cloud DMA utilities. Pick the tool that matches your PC or cosmetic goal.',
   },
   '/blog/': {
-    title: 'Valorant Hack Guides | Loader & ESP Setup',
+    title: 'Escape from Tarkov Hack Guides | Loader & ESP Setup',
     description:
-      'Valorant loader setup, Lite vs Pro picks, Vanguard patch notes, aim tuning, and ban-risk guides for Windows buyers after checkout.',
+      'Escape from Tarkov loader setup, Lite vs Pro picks, BattlEye patch notes, aim tuning, and ban-risk guides for Windows buyers after checkout.',
   },
   '/forum/': {
-    title: 'Valorant Cheat Forum | ESP & Aimbot Talk',
+    title: 'Escape from Tarkov Cheat Forum | ESP & Aimbot Talk',
     description:
-      'Buyer threads on Valorant ESP, aim smoothing, tier picks, and loader errors after patches. Community tips—not official Riot support.',
+      'Buyer threads on Escape from Tarkov ESP, aim smoothing, tier picks, and loader errors after patches. Community tips—not official Battlestate support.',
   },
   '/reviews/': {
-    title: 'Valorant Hacks Reviews | Buyer Ratings',
+    title: 'Escape from Tarkov Hacks Reviews | Buyer Ratings',
     description:
-      'Real ratings for Valorant Lite, Pro, HWID spoofer, appeals, and skin preview. See how buyers handle setup and patch days before you pay.',
+      'Real ratings for Escape from Tarkov Lite, Pro, HWID spoofer, appeals, and skin preview. See how buyers handle setup and patch days before you pay.',
   },
   '/faq/': {
-    title: 'Valorant Cheats FAQ | Vanguard & Loader',
+    title: 'Escape from Tarkov Cheats FAQ | BattlEye & Loader',
     description:
-      'Answers on Valorant ban risk, Vanguard, Lite vs Pro, HWID tools, and post-checkout loader access. Read before you buy on hacksvalorant.net.',
+      'Answers on Tarkov ban risk, BattlEye, Lite vs Pro, HWID tools, and loader access after checkout. Read before you buy on buytarkovcheats.net.',
   },
   '/terms/': {
-    title: 'Valorant Hacks Terms | License & Refunds',
+    title: 'Escape from Tarkov Hacks Terms | License & Refunds',
     description:
-      'License, refunds, personal use, and ban-risk rules for Valorant cheat purchases on hacksvalorant.net. Read before you complete checkout.',
+      'License, refunds, personal use, and ban-risk rules for Escape from Tarkov cheat purchases on buytarkovcheats.net. Read before you complete checkout.',
   },
   '/brand/': {
-    title: 'hacksvalorant.net Brand Kit | Logos & Links',
+    title: 'buytarkovcheats.net Brand Kit | Logos & Links',
     description:
-      'Official Valorant Hacks logos, canonical URLs, anchor text rules, and pillar guides for reviewers, affiliates, and partners citing us.',
+      'Official Escape from Tarkov Hacks logos, canonical URLs, anchor text rules, and pillar guides for reviewers, affiliates, and partners citing us.',
   },
   '/support/': {
-    title: 'Valorant Loader Support | Fix Setup Errors',
+    title: 'Escape from Tarkov Loader Support | Fix Setup Errors',
     description:
-      'Open a ticket with order ID, Windows build, and Vanguard errors. Loader delivery, HWID help, and checkout questions for Valorant buyers.',
+      'Open a ticket with order ID, Windows build, and BattlEye errors. Loader delivery, HWID help, and checkout questions for Escape from Tarkov buyers.',
   },
   '/status/': {
-    title: 'Valorant Cheat Status | ESP Online Now?',
+    title: 'Escape from Tarkov Cheat Status | ESP Online Now?',
     description:
-      'Live status for Valorant ESP, aimbot, and utilities after game or Vanguard patches. Wait for green before official matchmaking on PC.',
+      'Live status for Escape from Tarkov ESP, aimbot, and utilities after game or BattlEye patches. Wait for green before official matchmaking on PC.',
   },
   '/privacy/': {
-    title: 'Privacy Policy | hacksvalorant.net',
+    title: 'Privacy Policy | buytarkovcheats.net',
     description:
-      'How hacksvalorant.net handles cookies, analytics, support tickets, and checkout partner data—and what we never store on this domain.',
+      'How buytarkovcheats.net handles cookies, analytics, support tickets, and checkout partner data—and what we never store on this domain.',
   },
-  '/go/valorant/': {
-    title: 'Checkout Valorant Hacks | Lite or Pro',
+  '/go/tarkov/': {
+    title: 'Checkout Escape from Tarkov Hacks | Lite or Pro',
     description:
-      'Secure checkout for Valorant Lite and Pro. Payment unlocks the buyer portal, loader download, and setup walkthrough on Windows PC.',
+      'Secure checkout for Escape from Tarkov Lite and Pro. Payment unlocks the buyer portal, loader download, and setup walkthrough on Windows PC.',
   },
   '/go/skin-changer/': {
-    title: 'Checkout Valorant Skin Changer',
+    title: 'Checkout Escape from Tarkov Skin Changer',
     description:
-      'Pay for Valorant skin preview utilities. Cosmetics render on your client only; portal access opens after payment clears.',
+      'Pay for Escape from Tarkov skin preview utilities. Cosmetics render on your client only; portal access opens after payment clears.',
   },
   '/go/hwid-spoofer/': {
-    title: 'Checkout Valorant HWID Spoofer',
+    title: 'Checkout Escape from Tarkov HWID Spoofer',
     description:
-      'Buy Valorant HWID spoofer when Vanguard flagged your PC. Portal guide after checkout—use only for hardware-level restrictions.',
+      'Buy Escape from Tarkov HWID spoofer when BattlEye flagged your PC. Portal guide after checkout—use only for hardware-level restrictions.',
   },
   '/go/ugc/': {
-    title: 'Checkout Valorant Ban Appeal Tool',
+    title: 'Checkout Escape from Tarkov Ban Appeal Tool',
     description:
-      'Appeal workspace for Valorant ban cases. Templates unlock after payment; outcomes still depend on Vanguard and Riot review.',
+      'Appeal workspace for Escape from Tarkov ban cases. Templates unlock after payment; outcomes still depend on BattlEye and Battlestate review.',
   },
   '/go/cloud-dma/': {
-    title: 'Checkout Valorant Cloud DMA',
+    title: 'Checkout Escape from Tarkov Cloud DMA',
     description:
       'Cloud DMA checkout separate from combat tiers. Start the onboarding scan in the buyer portal once your payment completes.',
   },
@@ -139,124 +139,124 @@ const META = {
 
 const BLOG = {
   'cheat-codes': {
-    title: 'Valorant Cheat Codes vs Loader | Live Queues',
+    title: 'Escape from Tarkov Cheat Codes vs Loader | Live Queues',
     description:
-      'Custom lobby codes are not Unrated wallhacks. See what Valorant ESP loaders run in live matchmaking and when Lite makes sense on PC.',
+      'Custom lobby codes are not online raid wallhacks. See what Escape from Tarkov ESP loaders run in live matchmaking and when Lite makes sense on PC.',
   },
   'client-tips': {
-    title: 'Valorant Range to Unrated | Practice Guide',
+    title: 'Escape from Tarkov Range to online raid | Practice Guide',
     description:
-      'Move from The Range to live Valorant with ESP and aim help. What changes on real servers and which hack tier fits how you play.',
+      'Move from the shooting range to live Escape from Tarkov with ESP and aim help. What changes on real servers and which hack tier fits how you play.',
   },
   'use-codes': {
-    title: 'Valorant Loader Setup | After Checkout',
+    title: 'Escape from Tarkov Loader Setup | After Checkout',
     description:
-      'Download the portal loader, import presets, test in The Range, then queue Unrated. Step-by-step Valorant hack setup after you pay.',
+      'Download the portal loader, import presets, test in the shooting range, then enter a raid. Step-by-step Escape from Tarkov hack setup after you pay.',
   },
   features: {
-    title: 'Valorant Hack Features | Lite & Pro List',
+    title: 'Escape from Tarkov Hack Features | Lite & Pro List',
     description:
-      'Map ESP, radar, soft aim, and utilities to Valorant Lite, Pro, and standalone tools. Know what each checkout tier unlocks on PC.',
+      'Map ESP, radar, soft aim, and utilities to Escape from Tarkov Lite, Pro, and standalone tools. Know what each checkout tier unlocks on PC.',
   },
   'console-cmds': {
-    title: 'Valorant Debug vs Live Wallhack | PC Guide',
+    title: 'Escape from Tarkov Debug vs Live Wallhack | PC Guide',
     description:
-      'Practice Range tweaks are not Competitive wallhacks. Compare scope, Vanguard risk, and loader paths for Valorant on Windows.',
+      'Practice Range tweaks are not PMC raid wallhacks. Compare scope, BattlEye risk, and loader paths for Escape from Tarkov on Windows.',
   },
   'lite-vs-pro': {
-    title: 'Valorant Lite vs Pro | Which Hack to Buy',
+    title: 'Escape from Tarkov Lite vs Pro | Which Hack to Buy',
     description:
-      'Lite is ESP and radar only. Pro adds soft aim and triggerbot. Side-by-side Valorant modules and honest queue fit before checkout.',
+      'Lite is ESP and radar only. Pro adds soft aim and triggerbot. Side-by-side Escape from Tarkov modules and honest queue fit before checkout.',
   },
   script: {
-    title: 'Valorant Soft Aim Settings | Pro Triggerbot',
+    title: 'Escape from Tarkov Soft Aim Settings | Pro Triggerbot',
     description:
-      'Tune smoothing, FOV, and triggerbot on Valorant Pro. Cut through no-recoil hype and set aim that still looks natural in Unrated.',
+      'Tune smoothing, FOV, and triggerbot on Escape from Tarkov Pro. Cut through no-recoil hype and set aim that still looks natural in online raid.',
   },
   esp: {
-    title: 'Valorant Map Hack | ESP Boxes & Radar',
+    title: 'Escape from Tarkov Map Hack | ESP Boxes & Radar',
     description:
-      'Valorant map hack means player ESP plus 2D radar: boxes, health, and distance caps. Lite-focused tuning for Unrated on Windows PC.',
+      'Escape from Tarkov map hack means player ESP plus 2D radar: boxes, health, and distance caps. Lite-focused tuning for online raid on Windows PC.',
   },
   fov: {
-    title: 'Valorant FOV Hack | Wider View + ESP',
+    title: 'Escape from Tarkov FOV Hack | Wider View + ESP',
     description:
-      'Widen FOV on Valorant Lite or Pro without breaking your aim feel. Pair with ESP in open fights—avoid extreme values that look off.',
+      'Widen FOV on Escape from Tarkov Lite or Pro without breaking your aim feel. Pair with ESP in open fights—avoid extreme values that look off.',
   },
   skins: {
-    title: 'Valorant Skin Changer Guide | Local Preview',
+    title: 'Escape from Tarkov Skin Changer Guide | Local Preview',
     description:
       'Local weapon skin and buddy preview on your client. Teammates keep real inventories. Cosmetic utility checkout apart from combat tiers.',
   },
   'security-patch': {
-    title: 'Valorant Patch Day | Vanguard Loader Status',
+    title: 'Escape from Tarkov Patch Day | BattlEye Loader Status',
     description:
-      'After Valorant or Vanguard updates: check status, grab a fresh loader, and skip undetected ads until the build note is stable and green.',
+      'After Escape from Tarkov or BattlEye updates: check status, grab a fresh loader, and skip undetected ads until the build note is stable and green.',
   },
   hwid: {
-    title: 'Valorant HWID Spoofer | After Vanguard Ban',
+    title: 'Escape from Tarkov HWID Spoofer | After BattlEye Ban',
     description:
       'New account dies on one PC only? Hardware may be flagged. Spoof steps, restore points, and when ban appeals beat another purchase.',
   },
   'buy-guide': {
-    title: 'How to Buy Valorant Hacks | 2026 Checkout',
+    title: 'How to Buy Escape from Tarkov Hacks | 2026 Checkout',
     description:
       'Pick Lite or Pro, pay on partner checkout, open the buyer portal for loader and configs. Status checks and pricing tips included.',
   },
   bones: {
-    title: 'Valorant Aimbot Bones | Head vs Body',
+    title: 'Escape from Tarkov Aimbot Bones | Head vs Body',
     description:
-      'Head vs body priority and gun profiles on Valorant Pro. Example settings for Unrated without looking robotic on killcam.',
+      'Head vs body priority and gun profiles on Escape from Tarkov Pro. Example settings for online raid without looking robotic on killcam.',
   },
   'security-error': {
-    title: 'Vanguard Failed to Initialize | Valorant Fix',
+    title: 'BattlEye Failed to Initialize | Escape from Tarkov Fix',
     description:
-      'Vanguard startup errors are often broken installs—not instant bans. Repair steps before you buy HWID tools or appeal help.',
+      'BattlEye startup errors are often broken installs—not instant bans. Repair steps before you buy HWID tools or appeal help.',
   },
   external: {
-    title: 'External vs Internal Valorant Cheats',
+    title: 'External vs Internal Escape from Tarkov Cheats',
     description:
-      'Why hacksvalorant.net uses an external loader, how overlays attach, and how portal updates differ from injected Valorant DLL cheats.',
+      'Why buytarkovcheats.net uses an external loader, how overlays attach, and how portal updates differ from injected Escape from Tarkov DLL cheats.',
   },
   'stream-proof': {
-    title: 'Stream-Proof Valorant ESP | OBS Checklist',
+    title: 'Stream-Proof Escape from Tarkov ESP | OBS Checklist',
     description:
-      'Hide Valorant ESP from OBS and Discord capture before you stream. Quick record-and-review workflow for Lite and Pro on Windows.',
+      'Hide Escape from Tarkov ESP from OBS and Discord capture before you stream. Quick record-and-review workflow for Lite and Pro on Windows.',
   },
-  'valorant-esp-explained': {
-    title: 'Valorant Player ESP | Wallhack Explained',
+  'tarkov-esp-explained': {
+    title: 'Escape from Tarkov Player ESP | Wallhack Explained',
     description:
-      'Boxes, distance, health, and skeleton ESP in 5v5 Valorant. Which Lite and Pro presets to load before your first live queue.',
+      'Boxes, distance, health, and skeleton ESP in raid Escape from Tarkov. Which Lite and Pro presets to load before your first live queue.',
   },
-  'valorant-ability-esp': {
-    title: 'Valorant Utility ESP | Spike & Abilities',
+  'tarkov-loot-esp': {
+    title: 'Escape from Tarkov Loot ESP | Containers & Items',
     description:
-      'Ability, spike, and weapon awareness filters for Competitive and Unrated. Keep Valorant utility ESP readable without HUD clutter.',
+      'Loot, extract, and weapon ESP filters for PMC and Scav raids. Keep Tarkov container highlights readable without HUD clutter on PC.',
   },
-  'valorant-modes-guide': {
-    title: 'Valorant Modes Guide | Unrated & Ranked',
+  'tarkov-modes-guide': {
+    title: 'Escape from Tarkov Modes Guide | PMC & Scav Raids',
     description:
-      'How Unrated, Competitive, Swiftplay, and The Range map to Valorant hack modules. Search terms vs labels on hacksvalorant.net.',
+      'How PMC, Scav, offline, and the shooting range map to Tarkov hack modules. Search terms vs product labels on buytarkovcheats.net.',
   },
   'ban-risk-official': {
-    title: 'Valorant Ban Risk | Vanguard & Reports',
+    title: 'Escape from Tarkov Ban Risk | BattlEye & Reports',
     description:
-      'Vanguard, player reports, and patch-day risk in official Valorant matchmaking. What buyers should expect—no undetected promises.',
+      'BattlEye, player reports, and patch-day risk in official Escape from Tarkov matchmaking. What buyers should expect—no undetected promises.',
   },
-  'compare-valorant-hacks': {
-    title: 'Best Valorant Hacks 2026 | Compare Prices',
+  'compare-tarkov-hacks': {
+    title: 'Best Escape from Tarkov Hacks 2026 | Compare Prices',
     description:
-      'Best Valorant hacks 2026: Lite vs Pro modules, real hub prices, status workflow, and support paths before you checkout on PC.',
+      'Best Escape from Tarkov hacks 2026: Lite vs Pro modules, real hub prices, status workflow, and support paths before you checkout on PC.',
   },
   'script-limits': {
-    title: 'Valorant Aimbot Limits | FOV & Smoothing',
+    title: 'Escape from Tarkov Aimbot Limits | FOV & Smoothing',
     description:
-      'FOV circles, smoothing caps, and hotkeys on Valorant Pro. Why rage aim burns accounts—and how to test safely in The Range.',
+      'FOV circles, smoothing caps, and hotkeys on Escape from Tarkov Pro. Why rage aim burns accounts—and how to test safely in the shooting range.',
   },
-  'valorant-hacks-features': {
-    title: 'Valorant Cheats List 2026 | All Modules',
+  'tarkov-hacks-features': {
+    title: 'Escape from Tarkov Cheats List 2026 | All Modules',
     description:
-      'Full Valorant cheats list: Lite vs Pro ESP, aimbot stacks, pricing, status workflow, and links to ban risk and loader setup.',
+      'Full Escape from Tarkov cheats list: Lite vs Pro ESP, aimbot stacks, pricing, status workflow, and links to ban risk and loader setup.',
   },
 };
 
@@ -266,309 +266,309 @@ for (const [slug, meta] of Object.entries(BLOG)) {
 
 const FORUM = {
   'admin-official': {
-    title: 'Valorant Hacks on Live Servers? | Forum',
+    title: 'Escape from Tarkov Hacks on Live Servers? | Forum',
     description:
-      'Live Valorant matchmaking needs the external loader—not dev codes. Test ESP in The Range when hacksvalorant.net status is green.',
+      'Live Escape from Tarkov matchmaking needs the external loader—not dev codes. Test ESP in the shooting range when buytarkovcheats.net status is green.',
   },
   'after-patch': {
-    title: 'After a Valorant Patch | ESP Checklist',
+    title: 'After a Escape from Tarkov Patch | ESP Checklist',
     description:
-      'Post-patch Valorant routine: status banner, new loader, The Range ESP check, then Unrated. Skip yellow builds on Vanguard patch days.',
+      'Post-patch Tarkov routine: status banner, new loader, shooting-range ESP check, then online raids. Skip yellow builds on BattlEye patch days.',
   },
   'aim-smooth': {
-    title: 'Valorant Aimbot Smoothing | How It Feels',
+    title: 'Escape from Tarkov Aimbot Smoothing | How It Feels',
     description:
-      'How smoothing and FOV circles change Pro aim assist in Valorant. Conservative tuning tips for natural-looking Unrated fights.',
+      'How smoothing and FOV circles change Pro aim assist in Escape from Tarkov. Conservative tuning tips for natural-looking raid fights.',
   },
   'aim-smoothing-start': {
-    title: 'Starter Valorant Aim Smoothing | Forum',
+    title: 'Starter Escape from Tarkov Aim Smoothing | Forum',
     description:
-      'High smoothing, tight FOV, one gun in The Range—natural Pro defaults before you queue Valorant Unrated or Competitive.',
+      'High smoothing, tight FOV, one gun in the shooting range—natural Pro defaults before you queue Escape from Tarkov online raids.',
   },
-  'valorant-account-security': {
-    title: 'Valorant Account Security Tips | Forum',
+  'tarkov-account-security': {
+    title: 'Escape from Tarkov Account Security Tips | Forum',
     description:
-      'Avoid shady downloads and leaked portal logins. Account safety habits for Valorant players using external loaders on Windows.',
+      'Avoid shady downloads and leaked portal logins. Account safety habits for Escape from Tarkov players using external loaders on Windows.',
   },
-  'valorant-minimal-overlay': {
-    title: 'Minimal Valorant ESP in Swiftplay | Forum',
+  'tarkov-minimal-overlay': {
+    title: 'Minimal Escape from Tarkov ESP in Scav run | Forum',
     description:
-      'Player ESP only, radar off for short queues—lighter Valorant overlay when you trust audio in fast Unrated or Swiftplay sessions.',
+      'Player ESP only, radar off for short queues—lighter Escape from Tarkov overlay when you trust audio in fast online raid or Scav run sessions.',
   },
-  'valorant-radar-tip': {
-    title: 'Valorant Radar Hack Settings | Unrated',
+  'tarkov-radar-tip': {
+    title: 'Escape from Tarkov Radar Hack Settings | online raid',
     description:
-      'Smaller radar dots and lower refresh for Valorant Unrated. Pair 2D radar with audio instead of maxed ESP noise.',
+      'Smaller radar dots and lower refresh for Escape from Tarkov online raid. Pair 2D radar with audio instead of maxed ESP noise.',
   },
-  'valorant-tool-features-discussion': {
-    title: 'Compare Valorant Hack Shops | Forum',
+  'tarkov-tool-features-discussion': {
+    title: 'Compare Escape from Tarkov Hack Shops | Forum',
     description:
-      'Compatibility, updates, support, or module lists—what Valorant buyers check when comparing ESP and aimbot storefronts.',
+      'Compatibility, updates, support, or module lists—what Escape from Tarkov buyers check when comparing ESP and aimbot storefronts.',
   },
-  'valorant-patch-tool-compatibility': {
-    title: 'Valorant Patch Broke Hacks? | Forum',
+  'tarkov-patch-tool-compatibility': {
+    title: 'Escape from Tarkov Patch Broke Hacks? | Forum',
     description:
-      'Do Valorant updates break ESP and aimbot builds? Wait for portal builds and green status before you queue official matchmaking.',
+      'Do Escape from Tarkov updates break ESP and aimbot builds? Wait for portal builds and green status before you queue official matchmaking.',
   },
   'audio-vs-esp': {
-    title: 'Valorant ESP vs Sound | Forum Debate',
+    title: 'Escape from Tarkov ESP vs Sound | Forum Debate',
     description:
-      'Do not mute footsteps for radar-only habits. Valorant players say audio plus ESP beats wallhack-only awareness in duels.',
+      'Do not mute footsteps for radar-only habits. Escape from Tarkov players say audio plus ESP beats wallhack-only awareness in duels.',
   },
   'backup-before-update': {
-    title: 'Back Up Valorant Presets | Windows Patch',
+    title: 'Back Up Escape from Tarkov Presets | Windows Patch',
     description:
-      'Export Valorant portal configs before Windows or game patches wipe custom ESP and aimbot profiles on your gaming PC.',
+      'Export Escape from Tarkov portal configs before Windows or game patches wipe custom ESP and aimbot profiles on your gaming PC.',
   },
   'beginner-mistakes': {
-    title: 'Valorant Beginner Mistakes | Forum',
+    title: 'Escape from Tarkov Beginner Mistakes | Forum',
     description:
-      'New Valorant players overload overlays and queue types. Community advice before you add ESP or aim help to Unrated grind.',
+      'New Escape from Tarkov players overload overlays and queue types. Community advice before you add ESP or aim help to online raid grind.',
   },
-  'best-valorant-maps-for-beginners': {
-    title: 'Best Valorant Maps for New Players',
+  'best-tarkov-maps-for-beginners': {
+    title: 'Best Escape from Tarkov Maps for New Players',
     description:
-      'Ascent, Bind, or Haven first? New Valorant players discuss map learning paths before buying ESP tools on hacksvalorant.net.',
+      'Customs, Interchange, or Woods first? New Tarkov players discuss map paths before buying ESP on buytarkovcheats.net.',
   },
   'budget-weapons': {
-    title: 'Budget Valorant Loadouts | Unrated Tips',
+    title: 'Budget Escape from Tarkov Loadouts | online raid Tips',
     description:
-      'Cheap buy routes that still win Unrated fights. Economy talk for players pairing Lite ESP with smart Valorant weapon choices.',
+      'Cheap buy routes that still win raid fights. Economy talk for players pairing Lite ESP with smart Escape from Tarkov weapon choices.',
   },
   'camo-local-only': {
-    title: 'Valorant Skin Preview Visible? | Forum',
+    title: 'Escape from Tarkov Skin Preview Visible? | Forum',
     description:
-      'Skin previews are local only in Valorant—teammates see default guns. Know cosmetic limits before you clip or stream.',
+      'Skin previews are local only in Escape from Tarkov—teammates see default guns. Know cosmetic limits before you clip or stream.',
   },
   'cave-night-colors': {
-    title: 'Valorant ESP Colors on Dark Maps',
+    title: 'Escape from Tarkov ESP Colors on Dark Maps',
     description:
-      'Soft cyan boxes and amber utility pings for low-light Valorant maps—readable ESP without bloom on night site fights.',
+      'Soft cyan boxes and amber loot pings for low-light Escape from Tarkov maps—readable ESP without bloom on night site fights.',
   },
   'cave-preset': {
-    title: 'Competitive vs Unrated ESP Presets',
+    title: 'PMC raid vs online raid ESP Presets',
     description:
-      'Separate Valorant ESP presets for Competitive and Unrated—tighter boxes in ranked, wider radar for chaotic Unrated lobbies.',
+      'Separate Escape from Tarkov ESP presets for PMC and Scav raids—tighter boxes in online raid, wider radar for chaotic online raid lobbies.',
   },
   'chargeback-warning': {
-    title: 'Valorant Portal Locked After Chargeback',
+    title: 'Escape from Tarkov Portal Locked After Chargeback',
     description:
-      'Disputing Valorant hack payment can lock the portal. Email support with proof before your bank chargeback goes through.',
+      'Disputing Escape from Tarkov hack payment can lock the portal. Email support with proof before your bank chargeback goes through.',
   },
   'choose-tier': {
-    title: 'Pick Valorant Lite or Pro | Forum',
+    title: 'Pick Escape from Tarkov Lite or Pro | Forum',
     description:
-      'Match Valorant hack modules to your queues—ESP-only Lite or aimbot Pro. Compare features on the hub, then use secure checkout.',
+      'Match Escape from Tarkov hack modules to your queues—ESP-only Lite or aimbot Pro. Compare features on the hub, then use secure checkout.',
   },
   'cloud-dma-question': {
-    title: 'Valorant Cloud DMA vs Lite | Forum',
+    title: 'Escape from Tarkov Cloud DMA vs Lite | Forum',
     description:
-      'Cloud DMA is hardware onboarding—not a replacement for Lite ESP or Pro aimbot. Read both Valorant product pages before you buy.',
+      'Cloud DMA is hardware onboarding—not a replacement for Lite ESP or Pro aimbot. Read both Escape from Tarkov product pages before you buy.',
   },
   'discord-ticket-speed': {
-    title: 'Faster Valorant Support Tickets | Forum',
+    title: 'Faster Escape from Tarkov Support Tickets | Forum',
     description:
-      'Include order email, Windows build, and exact loader errors for faster Valorant hack support replies on hacksvalorant.net.',
+      'Include order email, Windows build, and exact loader errors for faster Escape from Tarkov hack support replies on buytarkovcheats.net.',
   },
   'dual-monitor-overlay': {
-    title: 'Valorant ESP Offset Dual Monitors',
+    title: 'Escape from Tarkov ESP Offset Dual Monitors',
     description:
-      'Fix misaligned Valorant ESP when Windows scaling or wrong GPU output shifts overlays on dual-monitor Windows setups.',
+      'Fix misaligned Escape from Tarkov ESP when Windows scaling or wrong GPU output shifts overlays on dual-monitor Windows setups.',
   },
   'duo-comms-overlay': {
-    title: 'Valorant Callouts vs Radar Colors',
+    title: 'Escape from Tarkov Callouts vs Radar Colors',
     description:
-      'Sync duo callouts with radar color keys so north/south comms match your Valorant ESP minimap overlay in Unrated stacks.',
+      'Sync duo callouts with radar color keys so north/south comms match your Escape from Tarkov ESP minimap overlay in online raid stacks.',
   },
   'esp-include': {
-    title: 'Valorant Lite ESP Modules | Forum',
+    title: 'Escape from Tarkov Lite ESP Modules | Forum',
     description:
-      'Boxes, spike timers, radar, and distance labels on Valorant Lite—what buyers get before ESP checkout and first Unrated queue.',
+      'Boxes, spike timers, radar, and distance labels on Escape from Tarkov Lite—what buyers get before ESP checkout and first online raid.',
   },
   'esp-radar-basics': {
-    title: 'Valorant ESP vs Radar Basics | Forum',
+    title: 'Escape from Tarkov ESP vs Radar Basics | Forum',
     description:
-      'How wallhack ESP and 2D radar differ, Vanguard risks, and what new Valorant buyers should read before installing overlays.',
+      'How wallhack ESP and 2D radar differ, BattlEye risks, and what new Escape from Tarkov buyers should read before installing overlays.',
   },
   'esp-setup': {
-    title: 'First Valorant ESP Setup | Wallhack',
+    title: 'First Escape from Tarkov ESP Setup | Wallhack',
     description:
-      'Enable Valorant ESP, test in The Range, tune colors and distance one step at a time. Starter layout before live Competitive.',
+      'Enable Escape from Tarkov ESP, test in the shooting range, tune colors and distance one step at a time. Starter layout before live PMC raid.',
   },
   'esp-vs-radar': {
-    title: 'Valorant ESP vs Radar | Player Picks',
+    title: 'Escape from Tarkov ESP vs Radar | Player Picks',
     description:
-      'On-screen ESP vs 2D radar for Valorant Competitive—what each shows, third-party risks, and what daily buyers prefer.',
+      'On-screen ESP vs 2D radar for Escape from Tarkov PMC raid—what each shows, third-party risks, and what daily buyers prefer.',
   },
   'ext-loader': {
-    title: 'External Valorant Loader | Forum Explainer',
+    title: 'External Escape from Tarkov Loader | Forum Explainer',
     description:
-      'External Valorant loader runs outside the game with overlay ESP and aimbot. Portal updates vs risky internal injectors.',
+      'External Escape from Tarkov loader runs outside the game with overlay ESP and aimbot. Portal updates vs risky internal injectors.',
   },
   'f1-console': {
-    title: 'Install Valorant Loader After Paying',
+    title: 'Install Escape from Tarkov Loader After Paying',
     description:
-      'Portal download, admin run once, The Range ESP test—quick post-checkout Valorant loader path before Unrated queue.',
+      'Portal download, admin run once, the shooting range ESP test—quick post-checkout Escape from Tarkov loader path before online raid.',
   },
   'favorite-map': {
-    title: 'Favorite Valorant Map or Queue | Forum',
+    title: 'Favorite Escape from Tarkov Map or Queue | Forum',
     description:
-      'Unrated vs Competitive vs The Range—which Valorant playlists you main and how that shapes ESP presets before checkout.',
+      'online raid vs PMC raid vs the shooting range—which Escape from Tarkov playlists you main and how that shapes ESP presets before checkout.',
   },
   'fov-settings': {
-    title: 'Valorant FOV Hack in Unrated | Forum',
+    title: 'Escape from Tarkov FOV Hack in online raid | Forum',
     description:
-      'Widen Valorant FOV without breaking aim feel. Unrated players share comfortable FOV hack values paired with Lite ESP on PC.',
+      'Widen Escape from Tarkov FOV without breaking aim feel. online raid players share comfortable FOV hack values paired with Lite ESP on PC.',
   },
   'fps-drop-long-session': {
-    title: 'Valorant FPS Drop Long Sessions',
+    title: 'Escape from Tarkov FPS Drop Long Sessions',
     description:
-      'Three-hour Valorant sessions stutter? Restart loader and game, disable verbose logging, lower textures with overlays on.',
+      'Three-hour Escape from Tarkov sessions stutter? Restart loader and game, disable verbose logging, lower textures with overlays on.',
   },
   'fps-drops-patch': {
-    title: 'Valorant FPS Drops After Patch',
+    title: 'Escape from Tarkov FPS Drops After Patch',
     description:
-      'Stutter after Valorant updates with overlays on? Driver, in-game settings, and ESP load tips from Windows 10 and 11 players.',
+      'Stutter after Escape from Tarkov updates with overlays on? Driver, in-game settings, and ESP load tips from Windows 10 and 11 players.',
   },
   'hwid-check': {
-    title: 'Valorant HWID Ban Next Steps | Forum',
+    title: 'Escape from Tarkov HWID Ban Next Steps | Forum',
     description:
-      'After Vanguard hardware flags: compare HWID spoofer vs new account. Valorant buyers share checks before spoofing or appeals.',
+      'After BattlEye hardware flags: compare HWID spoofer vs new account. Escape from Tarkov buyers share checks before spoofing or appeals.',
   },
   'keybind-clash': {
-    title: 'Valorant Loader Keybind Clash',
+    title: 'Escape from Tarkov Loader Keybind Clash',
     description:
-      'Remap loader menu off crouch or ability binds so Valorant movement keys stay untouched during live Unrated fights.',
+      'Remap loader menu off crouch or ability binds so Escape from Tarkov movement keys stay untouched during live raid fights.',
   },
   'lite-or-pro': {
-    title: 'Valorant Lite or Pro for Aim? | Forum',
+    title: 'Escape from Tarkov Lite or Pro for Aim? | Forum',
     description:
-      'Need only ESP? Lite. Want aimbot and recoil? Pro. Compare Valorant combat tiers on hacksvalorant.net before you pay.',
+      'Need only ESP? Lite. Want aimbot and recoil? Pro. Compare Escape from Tarkov combat tiers on buytarkovcheats.net before you pay.',
   },
   'lite-pro': {
-    title: 'Valorant Lite vs Pro Modules | Forum',
+    title: 'Escape from Tarkov Lite vs Pro Modules | Forum',
     description:
-      'Lite = ESP and radar. Pro adds aimbot and recoil macros. Compare Valorant hack tiers before checkout on hacksvalorant.net.',
+      'Lite = ESP and radar. Pro adds aimbot and recoil macros. Compare Escape from Tarkov hack tiers before checkout on buytarkovcheats.net.',
   },
   'lite-upgrade-path': {
-    title: 'Upgrade Valorant Lite to Pro | Forum',
+    title: 'Upgrade Escape from Tarkov Lite to Pro | Forum',
     description:
       'Mid-season Lite to Pro upgrade—configs usually carry over, but retune new aimbot tabs after the portal tier change.',
   },
   'mac-parallels-no': {
-    title: 'Valorant Hacks on Mac Parallels? | Forum',
+    title: 'Escape from Tarkov Hacks on Mac Parallels? | Forum',
     description:
-      'Valorant ESP needs native Windows 10/11. Parallels VMs fail Vanguard—buyers share why they built a small Win box instead.',
+      'Escape from Tarkov ESP needs native Windows 10/11. Parallels VMs fail BattlEye—buyers share why they built a small Win box instead.',
   },
   'mission-loot-filters': {
-    title: 'Valorant Utility ESP Filters | Forum',
+    title: 'Escape from Tarkov Utility ESP Filters | Forum',
     description:
-      'Filter utility and ability ESP instead of disabling everything. Keep Valorant player boxes; hide junk pings you ignore.',
+      'Filter utility and loot ESP instead of disabling everything. Keep Escape from Tarkov player boxes; hide junk pings you ignore.',
   },
   'objective-radar-timing': {
-    title: 'Valorant Site Pushes With Radar',
+    title: 'Escape from Tarkov Site Pushes With Radar',
     description:
-      'Use radar distance before swinging a site. Spike timer plus dots for safer Valorant Competitive rotates and retakes.',
+      'Use radar distance before swinging a site. Raid timer plus dots for safer Escape from Tarkov PMC raid rotates and re-engagements.',
   },
   'overlay-too-busy': {
-    title: 'Valorant ESP Too Crowded | Forum',
+    title: 'Escape from Tarkov ESP Too Crowded | Forum',
     description:
-      'Trim draw distance, team colors, and utility filters when Valorant ESP clutters the screen in busy ranked site fights.',
+      'Trim draw distance, team colors, and loot filters when Escape from Tarkov ESP clutters the screen in busy online raid site fights.',
   },
   'patch-day-status': {
-    title: 'Valorant Patch Day Status Flicker',
+    title: 'Escape from Tarkov Patch Day Status Flicker',
     description:
-      'Status banner flickers green on patch day—wait for the stable build note before loading Valorant ESP in Unrated.',
+      'Status banner flickers green on patch day—wait for the stable build note before loading Escape from Tarkov ESP in online raid.',
   },
   'patch-wait-time': {
-    title: 'How Long After Valorant Patch? | Forum',
+    title: 'How Long After Escape from Tarkov Patch? | Forum',
     description:
-      'Yellow status after Valorant or Vanguard patches? Back up configs, skip ranked, and wait for a stable green build note.',
+      'Yellow status after Escape from Tarkov or BattlEye patches? Back up configs, skip online raid, and wait for a stable green build note.',
   },
   'pre-install': {
-    title: 'Before Installing Valorant Hacks | Forum',
+    title: 'Before Installing Escape from Tarkov Hacks | Forum',
     description:
-      'Read status banner, Windows build notes, and setup guides before installing Valorant ESP or aimbot tools from the portal.',
+      'Read status banner, Windows build notes, and setup guides before installing Escape from Tarkov ESP or aimbot tools from the portal.',
   },
   'recoil-drill': {
-    title: 'Test Valorant Recoil Profiles | Forum',
+    title: 'Test Escape from Tarkov Recoil Profiles | Forum',
     description:
-      'Practice recoil and aimbot profiles per gun in The Range before Unrated. One weapon and one profile at a time.',
+      'Practice recoil and aimbot profiles per gun in the shooting range before raiding online. One weapon and one profile at a time.',
   },
   'second-monitor-map': {
-    title: 'Valorant Map on Second Monitor',
+    title: 'Escape from Tarkov Map on Second Monitor',
     description:
-      'Wiki or map on iPad beside Valorant—keep ESP on the main monitor only. Workflow tips that do not replace game sense.',
+      'Wiki or map on iPad beside Escape from Tarkov—keep ESP on the main monitor only. Workflow tips that do not replace game sense.',
   },
   'security-init': {
-    title: 'Vanguard Failed to Initialize | Forum',
+    title: 'BattlEye Failed to Initialize | Forum',
     description:
-      'Vanguard startup errors after Valorant patches—verify game files, repair Vanguard, reboot. Not always an instant HWID ban.',
+      'BattlEye startup errors after Escape from Tarkov patches—verify game files, repair BattlEye, reboot. Not always an instant HWID ban.',
   },
   'share-presets': {
-    title: 'Share Valorant ESP Presets Safely',
+    title: 'Share Escape from Tarkov ESP Presets Safely',
     description:
-      'Export portal JSON configs—never share passwords. Swap Valorant Lite or Pro presets with friends on their own licenses.',
+      'Export portal JSON configs—never share passwords. Swap Escape from Tarkov Lite or Pro presets with friends on their own licenses.',
   },
   'shared-family-pc': {
-    title: 'Family PC Valorant Loader User',
+    title: 'Family PC Escape from Tarkov Loader User',
     description:
-      'Use a dedicated Windows user for Valorant loader and portal login on shared PCs—isolate configs, downloads, and tickets.',
+      'Use a dedicated Windows user for Escape from Tarkov loader and portal login on shared PCs—isolate configs, downloads, and tickets.',
   },
   'skin-info': {
-    title: 'Valorant Skin Changer Limits | Forum',
+    title: 'Escape from Tarkov Skin Changer Limits | Forum',
     description:
-      'Local weapon skin previews only—teammates see real inventory. Know Valorant cosmetic limits before utility checkout.',
+      'Local weapon skin previews only—teammates see real inventory. Know Escape from Tarkov cosmetic limits before utility checkout.',
   },
   'smartscreen-loader': {
-    title: 'SmartScreen Blocked Valorant Loader',
+    title: 'SmartScreen Blocked Escape from Tarkov Loader',
     description:
-      'Windows SmartScreen on first Valorant loader download—verify portal hash, allow once, open a ticket if the build still fails.',
+      'Windows SmartScreen on first Escape from Tarkov loader download—verify portal hash, allow once, open a ticket if the build still fails.',
   },
   'spawn-overlay-timing': {
-    title: 'When to Enable Valorant Radar ESP',
+    title: 'When to Enable Escape from Tarkov Radar ESP',
     description:
-      'Toggle full Valorant ESP after spawn, not in buy phase, to cut loading noise before Competitive or Unrated rounds start.',
+      'Toggle full Escape from Tarkov ESP after spawn, not in buy phase, to cut loading noise before PMC or Scav raids rounds start.',
   },
   'strafe-safe': {
-    title: 'Valorant Strafe Drills With Pro Aim',
+    title: 'Escape from Tarkov Strafe Drills With Pro Aim',
     description:
-      'Safe The Range drills for aimbot smoothing—repeat counter-strafe patterns before copying profiles to live Valorant servers.',
+      'Safe the shooting range drills for aimbot smoothing—repeat counter-strafe patterns before copying profiles to live Escape from Tarkov servers.',
   },
   'strafe-server': {
-    title: 'Valorant Strafe on Custom Server',
+    title: 'Escape from Tarkov Strafe on Custom Server',
     description:
-      'Use The Range or a custom game to drill recoil and aimbot profiles before live Valorant Unrated or Competitive queue.',
+      'Use the shooting range or a custom game to drill recoil and aimbot profiles before live Escape from Tarkov online raids queue.',
   },
   'stream-check': {
-    title: 'Test Stream-Proof Valorant ESP | OBS',
+    title: 'Test Stream-Proof Escape from Tarkov ESP | OBS',
     description:
-      'Record OBS or Game Bar tests so Valorant ESP stays off your VOD. Stream-proof checklist for Lite and Pro before you go live.',
+      'Record OBS or Game Bar tests so Escape from Tarkov ESP stays off your VOD. Stream-proof checklist for Lite and Pro before you go live.',
   },
   'thermal-map-colors': {
-    title: 'Crowded Lobby Valorant ESP Colors',
+    title: 'Crowded Lobby Escape from Tarkov ESP Colors',
     description:
-      'Thin Valorant ESP outlines beat thick boxes when late-round fights crowd the screen—distance text near crosshair helps.',
+      'Thin Escape from Tarkov ESP outlines beat thick boxes when late-round fights crowd the screen—distance text near crosshair helps.',
   },
   'ugc-timeline': {
-    title: 'Valorant Ban Appeal Timelines | Forum',
+    title: 'Escape from Tarkov Ban Appeal Timelines | Forum',
     description:
-      'Ban appeal paperwork takes weeks, not hours. Realistic expectations for Riot review and case tracking on Valorant accounts.',
+      'Ban appeal paperwork takes weeks, not hours. Realistic expectations for Battlestate review and case tracking on Escape from Tarkov accounts.',
   },
   'vpn-portal-login': {
-    title: 'VPN Blocking Valorant Portal? | Forum',
+    title: 'VPN Blocking Escape from Tarkov Portal? | Forum',
     description:
-      'Pause VPN for portal CDN downloads or split-tunnel Valorant loader files—corporate VPN users share checkout workarounds.',
+      'Pause VPN for portal CDN downloads or split-tunnel Escape from Tarkov loader files—corporate VPN users share checkout workarounds.',
   },
   'wifi-vs-ethernet': {
-    title: 'Valorant Loader on Wi‑Fi Lag | Forum',
+    title: 'Escape from Tarkov Loader on Wi‑Fi Lag | Forum',
     description:
-      'Portal downloads on Wi‑Fi are fine, but Valorant Unrated can stutter—Ethernet to the router fixed jitter for overlay users.',
+      'Portal downloads on Wi‑Fi are fine, but Escape from Tarkov online raid can stutter—Ethernet to the router fixed jitter for overlay users.',
   },
   'wrong-tier-refund': {
-    title: 'Wrong Valorant Tier Purchased | Forum',
+    title: 'Wrong Escape from Tarkov Tier Purchased | Forum',
     description:
-      'Bought Pro but needed Lite? Open a support ticket with order ID—avoid chargebacks that lock your Valorant buyer portal.',
+      'Bought Pro but needed Lite? Open a support ticket with order ID—avoid chargebacks that lock your Escape from Tarkov buyer portal.',
   },
 };
 
@@ -576,106 +576,13 @@ for (const [slug, meta] of Object.entries(FORUM)) {
   META[`/forum/${slug}/`] = meta;
 }
 
-/** Route-hash picks a unique tail so short copy can land near 145–150 chars without dupes. */
-function routeHash(route) {
-  let h = 2166136261;
-  for (let i = 0; i < route.length; i++) {
-    h ^= route.charCodeAt(i);
-    h = Math.imul(h, 16777619);
-  }
-  return h >>> 0;
-}
-
-const DESCRIPTION_TAILS = [
-  ' Read the free hacksvalorant.net guide.',
-  ' Updated for Windows 10 and 11 PC buyers.',
-  ' Check live status before you queue Unrated.',
-  ' Lite and Pro tiers compared on the hub.',
-  ' Vanguard patch tips from real buyers.',
-  ' Portal loader steps after secure checkout.',
-  ' Compare ESP modules before you pay today.',
-  ' Honest ban-risk notes for official queues.',
-  ' The Range tests first, then live matchmaking.',
-  ' Support tickets welcome if setup fails.',
-  ' Hub pricing, status, and setup in one place.',
-  ' Built for Unrated and Competitive on PC.',
-  ' External loader workflow explained clearly.',
-  ' No undetected hype—check green status first.',
-  ' Bookmark for the next Valorant patch day.',
-  ' Join buyer threads on hacksvalorant.net.',
-  ' Step-by-step help after partner checkout.',
-  ' Skin utilities stay separate from combat tiers.',
-  ' HWID and appeal tools linked from the hub.',
-  ' Radar, ESP, and aim modules in plain English.',
-  ' New here? Start at the Valorant hacks hub.',
-  ' Free forum tips—community, not Riot support.',
-  ' Tune presets before your first ranked game.',
-  ' OBS stream-proof checks linked from our blog.',
-  ' Compare Lite ESP vs Pro aim on one page.',
-  ' Cloud DMA path documented apart from combat.',
-  ' Refund rules and license terms on /terms/.',
-  ' Star ratings from verified Valorant buyers.',
-  ' FAQ covers Vanguard, loader, and HWID bans.',
-  ' Fast answers for post-checkout loader errors.',
-  ' Competitive rotations: radar plus sound still win.',
-  ' Swiftplay and Unrated preset ideas inside.',
-  ' Triggerbot and smoothing guides on the blog.',
-  ' Utility ESP filters without HUD clutter.',
-  ' Spike timer overlays explained for retakes.',
-  ' Appeal templates stay in the UGC utility tier.',
-  ' Spoofer guide for hardware-level Vanguard flags.',
-  ' Local skin preview—cosmetics never sync live.',
-  ' Ethernet beats Wi‑Fi jitter for long sessions.',
-  ' Chargeback warnings: keep portal access open.',
-];
-
-const MICRO_TAILS = [
-  ' See hacksvalorant.net.',
-  ' Windows PC tips inside.',
-  ' Check hub status first.',
-  ' Lite vs Pro on the hub.',
-  ' Vanguard-aware buyer notes.',
-  ' Free forum thread—join in.',
-  ' Read before you checkout.',
-  ' External loader workflow.',
-  ' Unrated setup after pay.',
-  ' Status green, then queue.',
-  ' Portal help if setup fails.',
-  ' No undetected promises here.',
-  ' The Range test, then queue.',
-  ' ESP and radar in plain talk.',
-  ' Honest ban-risk context.',
-  ' Star reviews on the hub.',
-  ' Patch-day checklist linked.',
-  ' Support ticket tips included.',
-  ' Competitive and Unrated notes.',
-  ' Cosmetically separate tiers.',
-];
-
-function polishDescription(route, description) {
-  const desc = description.trim();
-  if (desc.length >= 145) return desc;
-  const tails = [...DESCRIPTION_TAILS, ...MICRO_TAILS];
-  const start = routeHash(route) % tails.length;
-  let best = desc;
-  for (let i = 0; i < tails.length; i++) {
-    const tail = tails[(start + i) % tails.length];
-    let base = desc.endsWith('.') ? desc.slice(0, -1) : desc;
-    while (base.length + tail.length + 2 > 150 && base.split(/\s+/).length > 8) {
-      const shorter = base.replace(/\s+[^.\s]+\.?$/, '').trim();
-      if (shorter === base) break;
-      base = shorter;
-    }
-    const candidate = `${base}. ${tail}`.replace(/\s+/g, ' ').trim();
-    if (candidate.length > 150) continue;
-    if (candidate.length > best.length) best = candidate;
-    if (candidate.length >= 142) return candidate;
-  }
-  return best.length > desc.length ? best : desc;
-}
-
+/** Descriptions are hand-written to ≤150 chars — do not auto-pad (breaks sentences). */
 for (const [route, entry] of Object.entries(META)) {
-  entry.description = polishDescription(route, entry.description);
+  const d = entry.description.trim();
+  if (d.length > 150) {
+    throw new Error(`Pre-patch description too long (${d.length}) on ${route}: ${d}`);
+  }
+  entry.description = d;
 }
 
 function escapeRe(s) {

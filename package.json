@@ -1,5 +1,5 @@
 {
-  "name": "hacksvalorant",
+  "name": "buytarkovcheats",
   "type": "module",
   "version": "0.0.1",
   "engines": {
@@ -21,9 +21,11 @@
     "seo:edge": "node scripts/verify-edge-seo.mjs",
     "seo:production": "node scripts/verify-edge-seo.mjs && node scripts/seo-env-report.mjs",
     "seo:smoke": "node scripts/smoke-production.mjs",
+    "seo:smoke:local": "node scripts/smoke-dist.mjs",
     "seo:postdeploy": "node scripts/seo-postdeploy.mjs",
     "seo:ping-sitemap": "node scripts/ping-sitemaps.mjs",
     "seo:jsonld": "node scripts/validate-jsonld-dist.mjs",
+    "seo:indexability": "node scripts/verify-indexability.mjs",
     "bing:submit": "node scripts/bing-webmaster-submit.mjs",
     "verify:integrations": "node scripts/verify-build-integrations.mjs",
     "verify:checkout": "node scripts/verify-checkout-urls.mjs",
@@ -33,7 +35,7 @@
     "start": "node scripts/serve.mjs",
     "astro": "astro",
     "optimize:images": "node scripts/optimize-images.mjs",
-    "media:valorant": "node scripts/optimize-images.mjs",
+    "media:tarkov": "node scripts/optimize-images.mjs",
     "brand:icons": "node scripts/make-favicon.mjs",
     "brand:emblem": "node scripts/prepare-emblem-image.mjs",
     "env:init": "node scripts/ensure-env.mjs",

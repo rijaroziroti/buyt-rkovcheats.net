@@ -3,8 +3,8 @@ import { loadDotEnv } from './load-dotenv.mjs';
 
 loadDotEnv();
 
-/** Cloudflare Builds: bake canonical URLs for hacksvalorant.net (override with SITE_ORIGIN / SITEMAP_ORIGIN in CI if needed). */
-const productionOrigin = 'https://hacksvalorant.net';
+/** Cloudflare Builds: bake canonical URLs for buytarkovcheats.net (override with SITE_ORIGIN / SITEMAP_ORIGIN in CI if needed). */
+const productionOrigin = 'https://buytarkovcheats.net';
 process.env.SITE_ORIGIN ||= productionOrigin;
 process.env.SITEMAP_ORIGIN ||= productionOrigin;
 

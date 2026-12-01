@@ -7,8 +7,8 @@ const resourceLinks = [
   { href: '/brand/', label: 'Brand kit for partners', ariaLabel: 'Brand kit and citation guide' },
   { href: '/blog/', label: 'Blog archive', ariaLabel: 'Blog' },
   { href: '/reviews/', label: 'Buyer reviews', ariaLabel: 'Reviews' },
-  { href: '/products/valorant-hacks/pro/', label: 'Valorant Pro', ariaLabel: 'Valorant Pro tier' },
-  { href: '/products/valorant-hacks/', label: 'Products & utilities', ariaLabel: 'Products' },
+  { href: '/products/tarkov-hacks/pro/', label: 'Escape from Tarkov Pro', ariaLabel: 'Escape from Tarkov Pro tier' },
+  { href: '/products/tarkov-hacks/', label: 'Products & utilities', ariaLabel: 'Products' },
   { href: '/support/', label: 'Loader support & tickets', ariaLabel: 'Support' },
 ];
 
@@ -17,6 +17,7 @@ const legalLinks = [
   { href: '/privacy/', label: t.footer.privacy },
   { href: '/terms/', label: t.footer.terms },
   { href: '/sitemap-index.xml', label: 'Sitemap' },
+  { href: '/llms.txt', label: 'LLMs' },
 ];
 ---
 
@@ -28,14 +29,14 @@ const legalLinks = [
           <img
             src={SITE_WORDMARK}
             alt=""
-            width={400}
-            height={120}
-            class="brand-wordmark h-10 w-auto max-w-[11rem] shrink-0 object-contain object-left sm:max-w-[12.5rem]"
+            width={960}
+            height={480}
+            class="brand-wordmark h-12 w-auto max-w-[min(92vw,24rem)] shrink-0 object-contain object-left sm:h-[3.75rem] sm:max-w-[28rem]"
             loading="lazy"
             decoding="async"
             aria-hidden="true"
           />
-          <span class="sr-only">Valorant Hacks</span>
+          <span class="sr-only">Escape from Tarkov Hacks</span>
         </a>
         <p class="text-sm text-muted-foreground">{t.footer.tagline}</p>
       </div>

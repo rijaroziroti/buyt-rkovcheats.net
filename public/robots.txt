@@ -9,8 +9,27 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
+# AI training / retrieval crawlers (Google search uses Googlebot; Bing search uses Bingbot)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: CCBot
+Disallow: /
+
 Disallow: /go/
 Disallow: /404.html
 Disallow: /404/
 
-Sitemap: https://hacksvalorant.net/sitemap-index.xml
+Sitemap: https://buytarkovcheats.net/sitemap-index.xml

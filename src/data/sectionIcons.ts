@@ -1,9 +1,9 @@
 import type { IconName } from '../components/icons/types';
 
 export const featureIcons: Record<string, IconName> = {
-  'Script / movement assist': 'featureScript',
+  'Aimbot / soft aim': 'featureScript',
   'Player ESP': 'featureEsp',
-  'spike & utility ESP': 'featureRadar',
+  'loot & container ESP': 'featureRadar',
   'Recoil control macros / Timing precision': 'stepCrosshair',
   'Utility Suite': 'featureUtilitySuite',
   'Ammo cache assist': 'compareAutoFarm',
@@ -56,7 +56,7 @@ export const heroStatusPills: { icon: IconName; label: string }[] = [
   { icon: 'mapHack', label: 'Map Hack' },
   { icon: 'support247', label: '24/7 Support' },
   { icon: 'instantDelivery', label: 'Instant Delivery' },
-  { icon: 'rankedSafe', label: 'Patch Ready' },
+  { icon: 'raidSafe', label: 'Patch Ready' },
   { icon: 'triggerBot', label: 'Trigger Bot' },
   { icon: 'boneSelect', label: 'Target priority' },
   { icon: 'liveStatus', label: 'Live Status' },
@@ -101,7 +101,7 @@ export const productAcquisitionStepIcons: IconName[] = [
 /** Product detail requirement tiles — prefer compat-style icons where mapped */
 export const productRequirementIcons: Partial<Record<IconName, IconName>> = {
   reqWindows: 'compatWindows',
-  reqRiot: 'compatRiot',
+  reqTarkov: 'compatTarkov',
   reqSettings: 'compatPackage',
   reqWifi: 'compatWifi',
   reqCpu: 'compatMonitor',
@@ -119,7 +119,7 @@ export function requirementDisplayIcon(icon: IconName): IconName {
 export const compatibilityIcons: IconName[] = [
   'compatWindows',
   'compatPackage',
-  'compatRiot',
+  'compatTarkov',
   'compatMonitor',
   'compatRefresh',
   'compatWifi',

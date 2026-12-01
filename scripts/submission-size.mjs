@@ -13,7 +13,6 @@ const skipDirs = new Set([
   '.cursor',
   '.wrangler',
   'source-site',
-  'h-cksvalorant.net-main',
   'agent-tools',
 ]);
 const maxBytes = Number(process.env.SUBMISSION_MAX_FILE_BYTES) || 100 * 1024 * 1024;

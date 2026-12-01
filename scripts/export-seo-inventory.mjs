@@ -19,8 +19,8 @@ function escapeCsv(value) {
 function primaryKeywords(title, h1) {
   const combined = `${title} ${h1}`.toLowerCase();
   const terms = [
-    'valorant cheats',
-    'valorant hacks',
+    'tarkov cheats',
+    'tarkov hacks',
     'esp',
     'aimbot',
     'wallhack',
@@ -31,7 +31,7 @@ function primaryKeywords(title, h1) {
     'dma',
     'triggerbot',
     'eac',
-    'ranked',
+    'online raid',
     'loader',
   ];
   return terms.filter((t) => combined.includes(t.replace(' ', '')) || combined.includes(t)).join('; ');

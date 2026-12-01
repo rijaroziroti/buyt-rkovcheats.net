@@ -1,12 +1,12 @@
 /**
- * Post-deploy smoke tests for hacksvalorant.net (DNS must resolve from this runner).
+ * Post-deploy smoke tests for buytarkovcheats.net (DNS must resolve from this runner).
  */
 import { loadDotEnv } from './load-dotenv.mjs';
 import { resolveIndexNowKey } from './resolve-indexnow-key.mjs';
 
 loadDotEnv();
 
-const origin = (process.env.SITE_ORIGIN || 'https://hacksvalorant.net').replace(/\/$/, '');
+const origin = (process.env.SITE_ORIGIN || 'https://buytarkovcheats.net').replace(/\/$/, '');
 const key = resolveIndexNowKey();
 
 const failures = [];
@@ -52,19 +52,47 @@ if (key) {
   }
 }
 
+for (const [label, path, expect200] of [
+  ['robots.txt', '/robots.txt', true],
+  ['sitemap-index.xml', '/sitemap-index.xml', true],
+  ['llms.txt', '/llms.txt', true],
+]) {
+  try {
+    const res = await headOrGet(`${origin}${path}`);
+    if (expect200 && res.status !== 200) {
+      failures.push(`${label}: HTTP ${res.status}`);
+    } else if (label === 'robots.txt') {
+      const body = await res.text();
+      if (!body.includes('sitemap-index.xml')) {
+        failures.push('robots.txt missing sitemap-index.xml reference');
+      }
+      if (/User-agent:\s*\*[\s\S]*?Disallow:\s*\/\s*$/m.test(body)) {
+        failures.push('robots.txt Disallow: / on User-agent: *');
+      }
+    } else if (label === 'sitemap-index.xml') {
+      const body = await res.text();
+      if (!body.includes('https://buytarkovcheats.net/sitemap-')) {
+        failures.push('sitemap-index.xml missing child sitemap HTTPS locs');
+      }
+    }
+  } catch (err) {
+    failures.push(`${label}: ${err instanceof Error ? err.message : err}`);
+  }
+}
+
 for (const [label, url] of [
-  ['HTTP valorant', 'http://hacksvalorant.net/'],
-  ['HTTPS www', 'https://www.hacksvalorant.net/'],
+  ['HTTP tarkov', 'http://buytarkovcheats.net/'],
+  ['HTTPS www', 'https://www.buytarkovcheats.net/'],
 ]) {
   try {
     const res = await headOrGet(url, 'HEAD');
     if (res.status >= 300 && res.status < 400) {
       const loc = res.headers.get('location') || '';
-      if (!loc.startsWith('https://hacksvalorant.net')) {
-        failures.push(`${label}: redirect ${res.status} → ${loc} (expected https://hacksvalorant.net/)`);
+      if (!loc.startsWith('https://buytarkovcheats.net')) {
+        failures.push(`${label}: redirect ${res.status} → ${loc} (expected https://buytarkovcheats.net/)`);
       }
     } else if (label === 'HTTPS www' && res.status === 200) {
-      failures.push(`${label}: expected 301 to valorant, got 200`);
+      failures.push(`${label}: expected 301 to tarkov, got 200`);
     }
   } catch (err) {
     failures.push(`${label}: ${err instanceof Error ? err.message : err}`);
